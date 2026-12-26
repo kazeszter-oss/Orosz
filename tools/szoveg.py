@@ -17,6 +17,9 @@ def szovegek(mappa='.'):
             for s in d['s']: add(s[0])
         if 'n' in k: add(k['n'][0])
         for s in k['r']: add(s[0])
+        for e in k['e']:  # a nyelvtani feladat megoldása, ahogy az app felolvassa
+            t = re.sub(r'\[(.+?)\]', lambda m: m.group(1).split('|')[0], e[0])
+            if re.search('[а-я]', t, re.I) and not re.search('[a-záéíóöőúüű]', re.sub(r'\{.*?\}', '', t), re.I): add(t)
     for r in B['r']: add(r[0])
     # A magyarázatok és táblázatok megérinthető szavai (az index.html fmt és tab2 szabályai szerint).
     def jar(x):
@@ -46,7 +49,7 @@ def szovegek(mappa='.'):
         i = next(iter(j)).index("'"); return w[:i] + "'" + w[i:]
     out, kimarad = {}, []
     for s in [*ki, *(x for x in extra if x not in ki)]:
-        t = re.sub(r' */ *', ', ', re.sub(r'\.\.\.', '', re.sub(SZO, potol, s))).strip(' ,')
+        t = re.sub('[{}]', '', s); t = re.sub(r' */ *', ', ', re.sub(r'\.\.\.', '', re.sub(SZO, potol, t))).strip(' ,')
         rossz = re.search('[A-Za-zÀ-ÿőűŐŰ0-9_\\[\\]|+=/<>*]', t) or not re.search(f'[{V}]', t) or \
             any(not any(c in V for c in w) and w.lower() not in ('в', 'к', 'с', 'ж', 'б') for w in re.findall(SZO, t)) or \
             re.fullmatch(r"[а-яё]([ ,–-]+[а-яё])+", t)
@@ -54,14 +57,7 @@ def szovegek(mappa='.'):
         else: out[s] = t
     return out, kimarad
 
-def szavanto(w):
-    """A hangsúlytalan о-t а-nak írja (így ejtik); az -ого/-его végződést békén hagyja."""
-    alap = w.replace('+', '')
-    if '+' not in w or alap.lower() in ('радио', 'видео'): return w
-    veg = re.search(r'\+?[ое]г\+?о(ся)?$', w, re.I); n = veg.start() if veg and len(alap) > 3 else len(w)
-    return re.sub(r'(?<!\+)[оО]', lambda m: 'а' if m.group(0) == 'о' else 'А', w[:n]) + w[n:]
-
-def silero(s, atir=False):
+def silero(s):
     egyedul = len(re.findall(r'[А-Яа-яЁё]+', s.replace("'", ''))) == 1
     def szo(m):
         w = m.group(0)
@@ -71,6 +67,6 @@ def silero(s, atir=False):
             jo = [i for i in mgh if w[i] in 'ёЁ']
             if not jo and len(mgh) == 1 and (egyedul or w.lower() not in GYENGE): jo = mgh
             if jo: w = w[:jo[0]] + '+' + w[jo[0]:]
-        return szavanto(w) if atir else w
+        return w
     t = re.sub(SZO, szo, s).strip()
     return t if t[-1] in '.!?…' else t + '.'
