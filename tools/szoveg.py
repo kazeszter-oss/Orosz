@@ -3,7 +3,7 @@ Kulcs: a szöveg pontosan úgy, ahogy az app kéri, hangsúlyjellel (до'ма �
 import json, re
 V = 'аеёиоуыэюяАЕЁИОУЫЭЮЯ'
 # Egy szótagú, a beszédben hangsúlytalan szavak: ezekre nem teszünk jelet.
-GYENGE = set('и а но да не ни на по за до из от об во со ко под над при про для без же бы ли то'.split())
+GYENGE = set('и а но да не ни на по за до из от од об во со ко под над при про для без же бы ли то'.split())
 SZO = r"[А-Яа-яЁё']+"
 puszta = lambda s: re.sub(r"([а-яёА-ЯЁ])'", r'\1', s)
 
@@ -57,7 +57,19 @@ def szovegek(mappa='.'):
         else: out[s] = t
     return out, kimarad
 
+# Kiejtés szerinti átírás ott, ahol a modell mérve nem hasonítja a hangokat (vokszál helyett vogzál).
+KIEJT = [('экза', 'эгза'), ('вокза', 'вогза'), ('рюкза', 'рюгза'), ('футбо', 'фудбо'), ('баскетбо', 'баскедбо'), ('спортза', 'спордза'),
+         ('анекдо', 'анегдо'), ("та'кже", "та'гже"), ("про'сьб", "про'зьб"), ("сде'л", "зде'л"), ("ску'чно", "ску'шно"), ("лёгк", "лёхк"), ("легко'", "лехко'")]
+def kiejtes(s):
+    for a, b in KIEJT:
+        s = re.sub(r"(?<![а-яёА-ЯЁ'])" + a, lambda m: b if m.group(0)[0].islower() else b[0].upper() + b[1:], s, flags=re.I)
+    # Elöljárók a következő szó első hangja szerint: з бра'том, од до'ма, ф саду'.
+    for a, b, k in (('с', 'з', 'бдгзж'), ('от', 'од', 'бдгзж'), ('в', 'ф', 'пткфсшчцщх')):
+        s = re.sub(rf"(?<![а-яёА-ЯЁ']){a} (?=[{k}])", lambda m: (b if m.group(0)[0].islower() else b[0].upper() + b[1:]) + ' ', s, flags=re.I)
+    return s
+
 def silero(s):
+    s = kiejtes(s)
     egyedul = len(re.findall(r'[А-Яа-яЁё]+', s.replace("'", ''))) == 1
     def szo(m):
         w = m.group(0)
