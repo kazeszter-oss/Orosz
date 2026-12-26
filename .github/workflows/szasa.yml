@@ -16,8 +16,8 @@ jobs:
           sudo apt-get update -q && sudo apt-get install -yq ffmpeg
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q omegaconf scipy numpy faster-whisper
-      - run: python tools/szasa.py
+      - run: python tools/katya.py
       - run: |
           git config user.name hangkeszito
           git config user.email actions@users.noreply.github.com
-          git add -f ki && git commit -qm "Szása hangja [skip ci]" && git push origin HEAD:szasa-hang
+          git add -f ki && git commit -qm "Kátya hangja [skip ci]" && git push origin HEAD:szasa-hang
