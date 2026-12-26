@@ -1,5 +1,12 @@
 [
-{"id":"ajandek","w":1,"p":"c","k":"Történelem","t":"Miért szilveszterkor jön a Télapó?","l":"Egy betiltott fenyőfa, egy újságcikk, és egy karácsony, amely átköltözött egy másik napra.","b":[
+{
+"id": "ajandek",
+"w": 1,
+"p": "c",
+"k": "Történelem",
+"t": "Miért szilveszterkor jön a Télapó?",
+"l": "Egy betiltott fenyőfa, egy újságcikk, és egy karácsony, amely átköltözött egy másik napra.",
+"b": [
 "Magyarországon december 24-én ajándékozunk, 31-én pedig bulizunk. Az oroszoknál a kettő egyetlen este: december 31-én ott a feldíszített fa, alatta az ajándék, az asztalnál a család, éjfélkor pedig pezsgő és tűzijáték. Ez nem ősi hagyomány. Nagyjából kilencven éves, és politikai döntésekből született.",
 "# Az első lökés: Nagy Péter",
 "Oroszországban sokáig szeptember 1-jén kezdődött az év, és nem Krisztus születésétől számolták, hanem a világ teremtésétől. Nagy Péter cár 1699 végén elrendelte, hogy mostantól az ország is január 1-jén lépjen új évbe, ahogy Európa nagy része. A moszkvaiaknak fenyőággal kellett díszíteniük a kapujukat, és tűzijáték is volt.",
@@ -18,8 +25,19 @@
 "A karácsony 1991-ben lett újra munkaszüneti nap, január 7-én. Addigra viszont az ajándék, a fa és a családi vacsora szerepe régen foglalt volt. A {Рождество'} ma inkább csendes, egyházi ünnep, a nagy családi este pedig maradt december 31.",
 "# Ha orosz ismerősöd van",
 "December végén így köszönts: {С Но'вым го'дом!} Szó szerint: „új évvel!\" A mondat eleje, a „gratulálok\" kimarad, ezért áll a két szó ilyen furcsa alakban. A karácsonyi jókívánság a {С Рождество'м!}, és ezt január 7-én illik mondani."
-],"y":["Újévi fenyőünnep a Kremlben","Кремлёвская ёлка"]},
-{"id":"film","w":1,"k":"Film","t":"A Sors iróniája: miért nézi mindenki ugyanazt?","l":"Egy részeg tévedés, egy tréfás rajzfilm a panelházakról, és egy lakótelep, ahol mindenhol otthon lehetsz.","b":[
+],
+"y": [
+"Újévi fenyőünnep a Kremlben",
+"Кремлёвская ёлка"
+]
+},
+{
+"id": "film",
+"w": 1,
+"k": "Film",
+"t": "A Sors iróniája: miért nézi mindenki ugyanazt?",
+"l": "Egy részeg tévedés, egy tréfás rajzfilm a panelházakról, és egy lakótelep, ahol mindenhol otthon lehetsz.",
+"b": [
 "Képzeld el, hogy szilveszter este hazamész. Jó az utca, jó a házszám, jó az emelet. A kulcsod nyitja a zárat, bent ugyanaz a szekrénysor fogad. Lefekszel aludni. Aztán egy idegen nő felráz, és azt kérdezi, mit keresel a lakásában. Kiderül, hogy a lakás nem a tiéd, sőt a város sem: hétszáz kilométerre vagy otthonról.",
 "Ez A sors iróniája alaphelyzete. Eldar Rjazanov kétrészes tévéfilmje 1976. január 1-jén ment le először, és mára az orosz újév része, ahogy nálunk karácsonykor a Reszkessetek, betörők.",
 "# Hogyan jut valaki rossz városba?",
@@ -37,8 +55,20 @@
 "! Egy mondat, amelyet biztosan hallasz benne: {С лёгким па'ром!} Szó szerint: „könnyű gőzzel!\" Fürdés után mondják annak, aki épp kijött a banyából vagy akár a zuhany alól. Erre utal a film címének második fele.",
 "# Hogyan nézd?",
 "A film több mint három óra, és kezdőként nem fogod érteni a szövegét. Nem is baj. Nézd felirattal, akár több részletben. Az első tíz perc, a rajzfilm és a fürdő, nyelvtudás nélkül is élvezhető."
-],"y":["A film keresése a YouTube-on","Ирония судьбы или С лёгким паром фильм"]},
-{"id":"snegurocska","w":1,"p":"f","k":"Mese és eredet","t":"Sznyegurocska: a lány, aki elolvadt","l":"Hogyan lett egy szomorú meséből a Télapó mosolygós unokája?","b":[
+],
+"y": [
+"A film keresése a YouTube-on",
+"Ирония судьбы или С лёгким паром фильм"
+]
+},
+{
+"id": "snegurocska",
+"w": 1,
+"p": "f",
+"k": "Mese és eredet",
+"t": "Sznyegurocska: a lány, aki elolvadt",
+"l": "Hogyan lett egy szomorú meséből a Télapó mosolygós unokája?",
+"b": [
 "Az orosz Télapó nem egyedül jár. Mellette áll egy fiatal lány kék vagy fehér kabátban, hosszú szőke copffal: ő {Снегу'рочка}, a Hólányka. A nevében ott a {снег}, a hó. Gyerekműsorokban ő beszél a kicsikhez, ő kéri meg őket, hogy kiáltsák együtt a fa nevét, és ő segít, ha valaki megijed a nagy szakállas öregtől.",
 "Más országok Télapóinak vannak manói, rénszarvasai, sőt felesége is. Unokája viszont szinte csak az orosznak van. A története pedig sokkal sötétebb, mint a jelmeze.",
 "# A mese",
@@ -54,8 +84,19 @@
 "Amikor 1935 után visszatért a fenyőünnep, a szervezőknek műsor kellett több száz gyereknek. A nagy szakállas {Дед Моро'з} egymaga kicsit félelmetes volt. Kellett mellé valaki, aki közvetít, énekel és játszik. 1937 újévén a moszkvai Szakszervezetek Házában, a nagy fenyőünnepen már ketten jelentek meg.",
 "A darabbeli lányból {вну'чка}, vagyis unoka lett. Így elkerülték a kérdést, hogy ki az anyja. Az olvadásról pedig senki nem beszélt többet.",
 "! Furcsa sors: a mesében azért érdekes, mert nem maradhat. Az ünnepen azért szeretik, mert minden évben visszajön."
-],"y":["Szovjet rajzfilm Sznyegurocskáról","Снегурочка мультфильм 1952"]},
-{"id":"dedmoroz","w":1,"k":"Mese és eredet","t":"Gyed Moroz: a fagy, aki megszelídült","l":"Valaha nem ajándékot hozott, hanem halálos hideget. Mitől lett jóságos?","b":[
+],
+"y": [
+"Szovjet rajzfilm Sznyegurocskáról",
+"Снегурочка мультфильм 1952"
+]
+},
+{
+"id": "dedmoroz",
+"w": 1,
+"k": "Mese és eredet",
+"t": "Gyed Moroz: a fagy, aki megszelídült",
+"l": "Valaha nem ajándékot hozott, hanem halálos hideget. Mitől lett jóságos?",
+"b": [
 "Az orosz Télapó neve {Дед Моро'з}, szó szerint Fagy nagyapó. A {моро'з} nem kedves szó: fagyot jelent, azt a hideget, amelyben megfagy a szempillád. Ez a név többet elárul az eredetéről, mint a piros kabát.",
 "# Akit jobb nem megsérteni",
 "A falusi ember számára a fagy valódi ellenfél volt. Elvihette a vetést, az állatot, az úton lévő embert. Ezért úgy beszéltek róla, mintha élne: öregember, aki az erdőben járkál, és botjával megkopogtatja a házak sarkát. Ha télen recsegnek a gerendák, ő jár arra.",
@@ -77,8 +118,19 @@
 "- Az ajándékért általában verset kell mondani vagy énekelni. A régi próbatételből ennyi maradt.",
 "Az 1990-es évek vége óta hivatalos lakcíme is van: Velikij Usztyug, egy régi északi kisváros, ahová a gyerekek leveleit küldik.",
 "! Ezt a mondatot már az első hetekben érteni fogod: {Дед Моро'з прино'сит пода'рки.} Télapó ajándékokat hoz."
-],"y":["A régi mesefilm: Morozko","Морозко фильм сказка 1964"]},
-{"id":"asztal","w":1,"k":"Mindennapok","t":"December 31. este, óráról órára","l":"Mi történik egy orosz lakásban szilveszterkor, és honnan jön a mandarin, a pezsgő és az elégetett cetli?","b":[
+],
+"y": [
+"A régi mesefilm: Morozko",
+"Морозко фильм сказка 1964"
+]
+},
+{
+"id": "asztal",
+"w": 1,
+"k": "Mindennapok",
+"t": "December 31. este, óráról órára",
+"l": "Mi történik egy orosz lakásban szilveszterkor, és honnan jön a mandarin, a pezsgő és az elégetett cetli?",
+"b": [
 "Képzeletben kopogjunk be egy átlagos orosz családhoz december 31-én délután. Természetesen nem minden család egyforma, de az itt következő képek nagy részére szinte bármelyikük ráismerne.",
 "# Délután négy: a konyha",
 "A hűtő nem csukódik be. Hatalmas tálban áll a franciasaláta, amelyet ott olivjének hívnak. Mellette a „hering bundában\": hal, krumpli, répa, tojás és cékla rétegesen, lila majonéz alatt. Van kocsonya, savanyúság, felvágott, vajas kenyér ikrával. Azért van mindenből ennyi, mert január 1-jén senki nem főz. Napokig ezt eszik.",
@@ -99,8 +151,20 @@
 "! Van egy mondás: ahogyan az új évet köszöntöd, úgy fogod végigélni. Ezért kerül mindenki a legjobb ruhájába, még ha csak a saját konyhájában ül is.",
 "# És másnap?",
 "Csend. Január 1. délelőttjén az utcák üresek. Az országban nagyjából január 8-ig tart a szünet, úgyhogy van idő a maradékra, a filmekre és a látogatásokra. Aztán jön a karácsony, majd egy második újév. De ez már a következő hét története."
-],"y":["Videók: orosz szilveszter otthon","как русские встречают Новый год дома влог"]},
-{"id":"naptar","w":2,"p":"c","k":"Történelem","t":"Két karácsony, két újév, egy naptár","l":"Hogyan veszített el Oroszország tizenhárom napot, és miért ünneplik meg ugyanazt kétszer?","b":[
+],
+"y": [
+"Videók: orosz szilveszter otthon",
+"как русские встречают Новый год дома влог"
+]
+},
+{
+"id": "naptar",
+"w": 2,
+"p": "c",
+"k": "Történelem",
+"t": "Két karácsony, két újév, egy naptár",
+"l": "Hogyan veszített el Oroszország tizenhárom napot, és miért ünneplik meg ugyanazt kétszer?",
+"b": [
 "Az orosz tél sorrendje magyar szemmel fordított. Nálunk előbb jön a karácsony, aztán az újév. Ott előbb az újév, egy héttel később a karácsony, majd még egy hét múlva megint újév. A rejtély kulcsa egy kétezer éves számítási hiba.",
 "# Tizenegy perc",
 "Julius Caesar naptára 365 nap és 6 órával számolt. A valódi év ennél nagyjából tizenegy perccel rövidebb. Ez semmiség, de 128 évente összeáll belőle egy nap. A 16. századra a naptár már tíz napot késett az évszakokhoz képest, és ez a húsvét kiszámításánál zavart okozott.",
@@ -124,8 +188,20 @@
 "- Január 13. éjjel: a régi új év",
 "- Január 19.: vízkereszt, amikor sokan jeges vízbe merülnek",
 "Magyarként innen nézve irigylésre méltó: ha valami nem sikerült az ünnepből, két hét múlva lehet pótolni."
-],"y":["Ortodox karácsonyi énekek","рождественские колядки русские"]},
-{"id":"szvjatki","w":2,"p":"f","k":"Népszokás","t":"Szvjatki: tizenkét éjszaka tükörrel és maszkkal","l":"Amikor a lányok a jövőjüket keresték, a fiúk medvének öltöztek, és mindenki félt egy kicsit.","b":[
+],
+"y": [
+"Ortodox karácsonyi énekek",
+"рождественские колядки русские"
+]
+},
+{
+"id": "szvjatki",
+"w": 2,
+"p": "f",
+"k": "Népszokás",
+"t": "Szvjatki: tizenkét éjszaka tükörrel és maszkkal",
+"l": "Amikor a lányok a jövőjüket keresték, a fiúk medvének öltöztek, és mindenki félt egy kicsit.",
+"b": [
 "A karácsony és a vízkereszt közötti időnek külön neve van: {свя'тки}, „szent napok\". Január 7-től 18-ig tart. A név jámbornak hangzik, de a régi falvakban ez volt az év legvadabb időszaka. Mulatság, rémtörténet és jóslás, sötétedés után.",
 "# Miért épp ekkor?",
 "Ez a tél közepe. A nap épp fordul, a mezőn nincs munka, az este délután kezdődik. A hiedelem szerint a régi év már véget ért, az új még nem indult el igazán, és ilyenkor résnyire nyitva marad az ajtó a két világ között. A holtak közelebb vannak, a szellemek járkálnak. Ami máskor rejtve van, az most megkérdezhető.",
@@ -147,5 +223,377 @@
 "# Mit szólt hozzá az egyház?",
 "Tiltotta. A jóslást bűnnek, a maskarát pogányságnak tartotta. Az emberek pedig megoldották: tizenkét napig jósoltak és maskaráztak, vízkeresztkor megtisztultak, és kezdődhetett a rendes élet.",
 "! Ma már kevesen veszik komolyan, de január elején az orosz internet tele van jóslós videókkal, és sok baráti társaságban előkerül a viasz vagy a kávézacc. Ugyanolyan fél komolyan, ahogy nálunk az ólomöntés szilveszterkor."
-],"y":["Szvjatki: szokások és énekek","святки колядки ряженые деревня"]}
+],
+"y": [
+"Szvjatki: szokások és énekek",
+"святки колядки ряженые деревня"
+]
+},
+{
+"id": "mosoly",
+"w": 3,
+"p": "c",
+"k": "Mindennapok",
+"t": "Miért nem mosolyog a pénztáros?",
+"l": "Nem haragszik rád. Csak nem ismer.",
+"b": [
+"Az első orosz bolti élmény sok külföldit megzavar. Belépsz, köszönsz, mosolyogsz, a pénztáros pedig úgy néz vissza, mintha épp most törtél volna el valamit. Pedig semmi baja veled. Egyszerűen mást jelent ott egy arckifejezés.",
+"# Két nyelv, egy arc",
+"Amerikában a mosoly udvariassági jel, olyan, mint a „jó napot\". Azt üzeni: nem vagyok veszélyes, minden rendben. Nem kell hozzá jókedv, és senki nem várja el, hogy őszinte legyen.",
+"Oroszul a {улы'бка} személyes üzenet. Azt jelenti: kedvellek, vagy épp boldog vagyok. Ha egy idegen kapja, értelmetlenné válik, sőt gyanússá. Mit akar tőlem? Rajtam nevet? El akar adni valamit?",
+"Joszif Sztyernyin nyelvész külön tanulmányt írt erről. Az egyik megfigyelése, hogy oroszul még rossz csengésű szókapcsolat is van a kötelező, szolgálati mosolyra. A kifejezés azt sugallja: ott van az arcon, de nincs mögötte senki.",
+"# Az ok kérdése",
+"Egy orosz akkor is megkérdezheti, miért mosolyogsz, ha nem bántásból teszi. A mosolynak oka kell legyen, és az oknak a többiek számára is érthetőnek. A közismert mondás szerint az ok nélküli nevetés a butaság jele. Gyerekként ezt rengetegen hallják az iskolában, amikor kuncognak a padban.",
+"A munka pedig komoly dolog. A mosolygó határőr vagy hivatalnok sokak szemében nem kedves, hanem olyan ember, aki nem figyel oda arra, amit csinál.",
+"# Honnan jöhet ez?",
+"Biztos válasz nincs, csak ötletek vannak. Szokták emlegetni a zord éghajlatot, a nehéz évszázadokat, a bizalmatlanságot az idegenekkel szemben. Mások szerint fordítva érdemes kérdezni: nem az oroszok mosolyognak keveset, hanem a szolgáltatóipar tanította meg az amerikaiakat sokat mosolyogni. Magyar szemmel talán nem is olyan idegen az orosz változat.",
+"# És ha megismernek?",
+"Ilyenkor jön a meglepetés. Aki az utcán kőarcú, az a konyhájában nevet, ölelget, etet, és hajnalig mesél. A távolság és a melegség között nincs sok átmenet: vagy idegen vagy, vagy a mieink közé tartozol. Ezért írják sokan, hogy oroszokkal nehéz megismerkedni, de könnyű barátkozni.",
+"! Ha mégis visszamosolyog rád valaki egy moszkvai boltban, örülj neki. Azt tényleg neked szánta.",
+"# Változik",
+"A nagyvárosi kávézókban, szállodákban ma már sok helyen mosolyognak. A 2018-as labdarúgó-világbajnokság előtt a vasút és a metró dolgozóinak külön képzést is tartottak, hogyan fogadják barátságosan a külföldieket. A fiatalok ezt természetesnek veszik, az idősebbek pedig néha megkérdezik: ugyan, min nevetsz?"
+],
+"y": [
+"Utcai interjúk: miért nem mosolyognak?",
+"почему русские не улыбаются опрос"
+]
+},
+{
+"id": "domovoj",
+"w": 3,
+"p": "f",
+"k": "Hiedelem",
+"t": "Domovoj: a lakótárs, akit sosem látsz",
+"l": "Kásával etették, nagyapának szólították, és költözéskor nem felejtették a régi házban.",
+"b": [
+"Éjjel recseg a padló. Eltűnt a kulcs, pedig ide tetted. A macska egy üres sarkot bámul. Egy régi orosz parasztházban ezekre volt egyszerű magyarázat: itt jár a {домово'й}. A neve a ház szóból jön, nagyjából azt jelenti: „a házi\".",
+"# Kicsoda ő?",
+"A legtöbben szőrös kis öregembernek képzelték, aki a kemence mögött vagy alatt lakik. Gyakran a gazdára hasonlított. De megjelenhetett menyétként, kígyóként vagy macskaként is. A nevét nem szívesen mondták ki. Inkább nagyapónak, gazdának vagy szomszédkának hívták.",
+"A nagyapó nem véletlen. Sok helyen úgy tartották, hogy a család első elhunyt őse marad a házban, és tovább vigyáz a rokonságra. A domovoj tehát nem kísértet, hanem családtag, csak éppen nagyon régi.",
+"# Mit csinált egész nap?",
+"Főleg az állatokkal törődött. Ha megkedvelt egy lovat, éjjel etette, és befonta a sörényét. A gazda reggel meglátta a fonatot, és tudta, hogy jó dolga lesz az állatnak. Ha viszont nem tetszett neki a ló színe, addig gyötörte, míg el nem adták.",
+"Jósolt is. Ha valaki éjjel arra ébredt, hogy nyomást érez a mellkasán, megkérdezte: jóra vagy rosszra? A meleg, szőrös érintés szerencsét ígért, a hideg és csupasz bajt.",
+"Nem tűrte a veszekedést, a káromkodást és a koszt. Ilyenkor csapkodta az edényeket, elrejtett dolgokat. Valójában a ház illemtanára volt: akitől nem lehetett eltitkolni, hogyan éltek a falak között.",
+"# Hogyan bántak vele?",
+"Tettek neki egy kis kását vagy tejet a kemencéhez, és ünnepnapokon meghívták az asztalhoz. A legfontosabb pillanat a költözés volt. A régi ház asszonya a kemencéből parazsat vitt az új otthon tűzhelyébe, vagy kitett egy bocskort, hogy abba üljön bele. Közben udvariasan hívta: gyere velünk, gazda, az új helyre.",
+"Akit ott felejtettek, az sírt az üres házban. Az új család pedig nem kapott védelmet, vagy ami rosszabb, összeveszett a két domovoj.",
+"# Miért hittek benne?",
+"Próbáld az ő szemükkel nézni. Egy fából épült ház mindig ad hangot. Az állat elvesztése éhezést jelenthetett, és nem lehetett tudni, miért betegszik meg az egyik, miért marad egészséges a másik. A domovoj arcot adott a szerencsének. Akinek arca van, azzal lehet beszélni, alkudni, meg lehet engesztelni.",
+"# Ma is itt van",
+"Az új lakásba ma is sok helyen a macskát engedik be elsőként. Ha elveszik valami, van, aki félhangosan megkéri: játszottál vele, most már add vissza. A nyolcvanas években született egy kedves bábfilmsorozat is egy kócos kis domovojról, Kuzjáról, akit minden orosz gyerek ismer.",
+"! A szőrös, morcos házi szellem így lett mesehős. Ugyanaz történt vele, mint a Fagy nagyapóval: amitől egykor tartottak, abból játék lett."
+],
+"y": [
+"Kuzja, a kis domovoj (bábfilm)",
+"Домовёнок Кузя мультфильм"
+]
+},
+{
+"id": "vizkereszt",
+"w": 3,
+"k": "Népszokás",
+"t": "Január 19.: beugrani a jeges vízbe",
+"l": "Miért áll sorba több száz ember éjszaka egy lék mellett, fürdőruhában?",
+"b": [
+"Január 18-án éjjel különös látvány fogad sok orosz tónál és folyónál. A jégbe kereszt alakú vagy téglalap formájú léket vágtak, mellette fa lépcső, sátor, lámpák, mentősök. Az emberek pedig papucsban, törölközővel várják a sorukat. Lemennek, háromszor alámerülnek, keresztet vetnek, és futnak a meleg sátorba.",
+"# Mit ünnepelnek?",
+"Ez a vízkereszt, Jézus megkeresztelkedésének napja. Nálunk január 6. Az oroszoknál a tizenhárom napos csúszás miatt január 19., erről az előző heti naptáras történetben olvashattál. Ezzel ér véget a karácsonyi időszak.",
+"A templomokban vizet szentelnek, és hosszú sorok állnak kannákkal, palackokkal. A szentelt {вода'} egész évre szól: betegségkor kortyolnak belőle, meghintik vele a lakást. A régi hit szerint ezen az éjszakán minden víz megszentelődik a világon, még a csapból folyó is.",
+"# A lék neve: Jordán",
+"A folyó jegén vágott léket Jordánnak hívják, a bibliai folyó után. A cári időkben Pétervárott az uralkodó is kivonult a Téli Palota elé, a Néva jegére. Díszsátor állt a lék fölött, egyházi menet érkezett, katonák sorakoztak, és ágyúk dörögtek, amikor a keresztet a vízbe merítették.",
+"# Tényleg ősi szokás a fürdés?",
+"Csak részben. Régen főleg azok merültek meg, akik a szent napok alatt maszkot hordtak vagy jósoltak, és le akarták mosni magukról. A tömeges fürdőzés mai formájában meglepően új: a szovjet korszak után, az utóbbi évtizedekben terjedt el igazán.",
+"Az egyház ráadásul nem írja elő. A papok évről évre elmondják, hogy ez népszokás, nem törli el a bűnöket, és attól senki nem lesz jobb hívő, hogy kibírta a hideget. Egy friss felmérésben a megkérdezetteknek körülbelül a hetede tervezte, hogy megmártózik. Sokan vannak, de messze nem „minden orosz\".",
+"# Akkor miért csinálják?",
+"- Van, akinek hit és megtisztulás kérdése.",
+"- Van, aki egészségesnek tartja, és egész télen edzi magát a hidegre.",
+"- Van, akinek bátorságpróba a barátokkal, utána forró tea és nagy nevetés.",
+"- És van, aki csak azt akarja érezni, hogy az új év most kezdődik igazán.",
+"! Ne próbáld ki egyedül vagy hirtelen ötlettől. A jeges víz megterheli a szívet, a keringést és a légzést, ezért állnak ott mentősök. Szívbetegnek és magas vérnyomásúnak kifejezetten veszélyes.",
+"# A vízkereszti hideg",
+"A népi megfigyelés szerint ilyenkor jönnek a tél legerősebb fagyai. Külön nevük is van: vízkereszti fagyok. A statisztika nem mindig igazolja őket, de ha január közepén megkérdezel egy oroszt, miért van ilyen hideg, jó eséllyel ezt feleli. Te pedig már hozzá tudod tenni: {хо'лодно}, vagyis hideg van."
+],
+"y": [
+"Vízkereszti merülés videókon",
+"крещенские купания прорубь"
+]
+},
+{
+"id": "nevek",
+"w": 4,
+"p": "c",
+"k": "Mindennapok",
+"t": "Egy ember, tizenöt név",
+"l": "Hogyan lesz Alekszandrból Sura, és honnan tudod, hogy éppen haragszanak rád?",
+"b": [
+"Aki először olvas orosz regényt, a huszadik oldal körül feladja: ki az a Mitya? Hát Dmitrij. És Mityenyka? Szintén Dmitrij. És Dmitrij Fjodorovics? Ő is. Az oroszok nem összezavarni akarnak. A név náluk hangerő-szabályozó: mindig pontosan jelzi, mennyire állsz közel valakihez.",
+"# A hivatalos hármas",
+"Minden orosz iratban három rész áll:",
+"- {и'мя}: a keresztnév,",
+"- {о'тчество}: az apai név, amely az apa keresztnevéből készül,",
+"- {фами'лия}: a vezetéknév. Vigyázz, nem családot jelent!",
+"Az apai név képzése egyszerű. Ha az apát Ivánnak hívják, a fia Ivanovics, a lánya Ivanovna. A testvérek apai neve tehát ugyanaz a név, két végződéssel. A vezetéknév is változik: a férj Ivanov, a feleség Ivanova.",
+"# Mikor melyiket?",
+"A keresztnév és az apai név együtt a tisztelet formája: {А'нна Ива'новна}. Így szólítod a tanárodat, az orvost, az idősebb szomszédot, a főnököt. Az „úr\" és az „asszony\" megfelelője létezik, de hivatalosan és hidegen cseng. Ezért van, hogy az orosz gyerek az első iskolai napon megtanulja a tanító néni teljes nevét.",
+"Fiatal munkahelyeken, informatikai cégeknél az apai név egyre inkább eltűnik, elég a keresztnév. De ha nem tudod, melyik illik, a hosszabb a biztonságos.",
+"# A becenevek birodalma",
+"Minden névnek van egy rövid alakja, és ez a hétköznapi név. Alekszandrból Szása lesz: {Са'ша, Шу'ра}, mindkettő ugyanaz az ember. Ez nem kedveskedés, hanem alapbeállítás: a barátok, kollégák így hívják. Nők és férfiak is lehetnek Szásák, mert Alekszandra is ugyanígy rövidül.",
+"Hogyan lett viszont Sura? Lépésenként: Alekszandr, Alekszasa, Szása, Szasura, Sura. Az eleje lekopott, és csak a becéző vég maradt. A Zsenya, a Kátya, a Ványa mellé tehát nem szabályt érdemes tanulni, hanem párokat.",
+"Erre jönnek az árnyalatok:",
+"- Szásenyka: gyengéd, nagymama vagy szerelmes mondja.",
+"- Száska: haveri vagy lekezelő, a hangsúlyon múlik.",
+"- Szányok: férfiak egymás közt, vállveregetéssel.",
+"- Alekszandr: ha anyád hívja így a konyhából, baj van.",
+"! Ez utóbbi működik magyarul is. A teljes név hirtelen távolságot teremt. Oroszul csak sokkal több lépcsőfok van a kettő között.",
+"# Hogyan olvass ezután regényt?",
+"Írd fel az első lapra a szereplők három nevét és becenevét. Aztán figyeld, ki mikor melyiket használja. Ha egy férfi Anna Szergejevnáról egyszer csak Ányára vált, ott történt valami, még ha az író nem is mondja ki.",
+"A te neved is kaphat orosz formát, ha szeretnéd. Apai nevet a külföldieknek általában nem adnak, de viccből bármikor kiszámolhatod: vedd apád keresztnevét, és tedd hozzá az -ovics vagy az -ovna végződést."
+],
+"y": [
+"Orosz becenevek magyarázata videón",
+"Russian names diminutives explained"
+]
+},
+{
+"id": "apainev",
+"w": 4,
+"p": "f",
+"k": "Történelem",
+"t": "Az apai név, amelyet ki kellett érdemelni",
+"l": "Volt idő, amikor egy -vics végződés többet ért, mint egy zsák arany.",
+"b": [
+"Ma minden orosz újszülött automatikusan megkapja az apja nevét. Pedig évszázadokon át ez kiváltság volt. A név végéből meg lehetett állapítani, ki előtt kell levenni a sapkát.",
+"# Kinek a fia vagy?",
+"Egy régi faluban nem volt szükség vezetéknévre. Ha három Iván élt ott, elég volt megkérdezni, melyikük kié: Iván, Péter fia. Sok más népnél ugyanígy volt, a skandináv -son végű nevek is innen jönnek. Izlandon ma is többnyire az apa vagy az anya nevéből lesz a gyerek második neve.",
+"Az orosz egyszerű ember neve ilyen volt: Ivan Petrov szin, „Iván, Péteré, a fia\". A fejedelmek, bojárok viszont a teljes, csengő formát használták: Ivan Petrovics. A két név ugyanazt mondja, mégis egy világ volt közöttük.",
+"# A végződés, amelyet a cár adott",
+"A Moszkvai Oroszországban a -vics hivatalos megkülönböztetés lett. Uralkodói kegyként is járhatott. A leghíresebb eset a Sztroganov családé: dúsgazdag sókereskedők voltak, akik pénzzel segítették a cárokat, és a 17. század elején kivételként megkapták a jogot, hogy a teljes apai nevüket használják. Nem voltak nemesek, mégis úgy kellett őket szólítani, mintha azok lennének.",
+"A 18. században a hivatalnoki rendszer még pontosabbá tette a dolgot. II. Katalin idején a rang döntötte el, hogyan írják valakinek a nevét az iratokban: a legfelsők teljes apai nevet kaptak, a középsők a régi „fia\" formát, a legalul lévőknek pedig csak a keresztnév és a vezetéknév jutott.",
+"! Képzeld el, hogy előléptetnek, és a jutalom az, hogy mostantól az apádat is megemlítik.",
+"# Lassan mindenkié lesz",
+"A 19. században a szokás leszivárgott. A művelt emberek egymást apai néven szólították, a cselédek is így beszéltek az urakról. A jobbágyok többségének viszont még hivatalos vezetékneve sem volt. Amikor 1861-ben felszabadultak, és iratokra lett szükségük, tömegesen kaptak nevet: az apjukról, a falujukról, a mesterségükről vagy egy régi gúnynévről.",
+"Innen vannak a mai leggyakoribb nevek. Kuznyecov a kovács, Popov a pap leszármazottja, a Szmirnov pedig csendes őst sejtet. A szovjet korszakban aztán már mindenkinek egységesen három név járt.",
+"# Ami megmaradt belőle",
+"Az idős parasztember a faluban néha csak apai néven szólította a másikat: Petrovics! Ivanovna! Ez ma is hallható, és van benne valami egyszerre tiszteletteljes és családias. Mintha azt mondaná: ismertem az apádat is.",
+"Ma néha vita tárgya, kell-e még az apai név. Vannak, akik fölöslegesnek tartják. Mások szerint épp ez a szép benne: amíg élsz, minden komoly pillanatban, a diplomaosztódon, az esküvődön, a munkahelyeden kimondják az apád nevét is a tiéd mellett."
+],
+"y": [
+"Honnan jönnek az orosz vezetéknevek?",
+"происхождение русских фамилий и отчеств"
+]
+},
+{
+"id": "tatjana",
+"w": 4,
+"k": "Ünnep",
+"t": "Tatjana napja, amikor a diákoké a város",
+"l": "Egy római vértanú, egy figyelmes fiú és egy étterem, ahonnan előre kihordták a drága bútort.",
+"b": [
+"Január 25-én Oroszországban két csoportnak gratulálnak: minden Tatjanának és minden egyetemistának. Elsőre semmi közük egymáshoz. Az összekötő kapocs egy naptári véletlen, vagy talán egy fiú, aki szerette az édesanyját.",
+"# A szent",
+"Tatjana a hagyomány szerint előkelő római lány volt, aki a harmadik században halt meg keresztény hitéért. Az egyház január 25-én emlékezik rá, a régi naptár szerint 12-én. A diákokhoz semmi köze nem volt.",
+"# Az aláírás",
+"1755-ben Ivan Suvalov, a művelt udvaronc Erzsébet cárnő elé tette az első moszkvai egyetem alapításának tervét. A tudományos ötletgazda Mihail Lomonoszov volt, a halászfiúból lett tudós, akinek a nevét ma az egyetem viseli. A cárnő épp Tatjana napján írta alá.",
+"A legenda szerint Suvalov szándékosan választotta a napot, mert édesanyját Tatjanának hívták, és névnapi ajándékként adta át neki az egyetemet. Bizonyítani nehéz, de olyan szép történet, hogy senki nem akar lemondani róla.",
+"# A nagy mulatság",
+"A 19. század második felében ez lett Moszkva legszabadabb napja. Reggel istentisztelet és ünnepi beszéd az egyetemen, délután ebéd, este pedig teljes felfordulás. A professzorok és a diákok ugyanarra az asztalra álltak fel, és beszédeket mondtak.",
+"A központ az Ermitázs étterem volt, Lucien Olivier helye. Igen, az Olivier, akiről a saláta a nevét kapta. A személyzet erre a napra kihordta a finom bútort és a tükröket, fűrészport szórt a padlóra, és egyszerű asztalokat tett be. A finom fogások helyett hideg étel, sör és vodka járt.",
+"A rendőrök aznap elnézőek voltak. A fiatal Csehov egyik tárcájában azzal viccelt, hogy mindent megittak, csak a Moszkva folyót nem, és azt is csak azért nem, mert be volt fagyva.",
+"# Szünet és visszatérés",
+"A forradalom után az egyházi eredetű ünnep nem kellett, próbálták proletár diáknappal helyettesíteni. A név mégis megmaradt az emlékezetben. A kilencvenes években az egyetem újra ünnepelni kezdte, 2005-ben pedig hivatalosan is az orosz diákság napja lett. A moszkvai egyetemen hagyományosan mézes italt, medovuhát kínálnak.",
+"# Miért épp jó időben jön?",
+"Mert vége a téli vizsgaidőszaknak. Aki átment, ünnepel, aki nem, az vigasztalódik, és kéthetes szünet következik. A vizsgákhoz saját babonák is tartoznak:",
+"- Vizsga előtt nem mosnak hajat, nehogy kimossák a tudást.",
+"- Ötkopejkás érmét tesznek a cipőjükbe, mert az ötös a legjobb jegy.",
+"- Éjfélkor kinyitják az ablakot, kirázzák az indexüket, és kikiabálnak az ingyen szerencséért: jöjjön be!",
+"! A {студе'нт} szót hallva tehát ne csak könyvekre gondolj. Az orosz hagyományban a diák az, aki januárban, mínusz tizenöt fokban, az ablakon kihajolva a szerencsével tárgyal."
+],
+"y": [
+"Diáknap Moszkvában",
+"Татьянин день МГУ праздник"
+]
+},
+{
+"id": "tea",
+"w": 5,
+"p": "c",
+"k": "Történelem",
+"t": "Hogyan lett orosz a kínai tea?",
+"l": "Egy cár, aki nem örült az ajándéknak, egy hónapokig tartó út, és egy fütyülő réz masina.",
+"b": [
+"Ha valaki azt mondja neked oroszul: {Попьём чай?}, akkor nem az italról kérdez. Azt kérdezi, van-e időd. A tea az ürügy, a beszélgetés a lényeg. De hogyan lett egy kínai növényből az orosz otthon jelképe?",
+"# Egy gyanús ajándék",
+"1638-ban a cár követe egy mongol uralkodónál járt, és drága prémeket vitt neki. Viszonzásul több tucat kiló szárított levelet kapott. A követ állítólag tiltakozott, hogy ennek nincs értéke, és szégyenkezve vitte haza. Az udvarban sem tudták, mit kezdjenek vele. Aztán valaki leforrázta, és kiderült, hogy ébren tart a végtelen templomi szertartásokon.",
+"# Az út, amely tovább tartott, mint egy tél",
+"A 18. században indult be a rendszeres kereskedelem egy apró határvárosban, Kjahtában. Az oroszok prémet adtak, a kínaiak teát. Onnan tevén, szekéren, szánon vitték át Szibérián, folyókon és hágókon keresztül. Az út hónapokig tartott, néha egy évnél is tovább. Ezért a tea sokáig az urak itala maradt, és lakattal zárták.",
+"A 19. században lett olcsóbb, és ekkor hódította meg a kereskedőket, a kocsisokat, végül a falut. Annyira összeforrt a mindennapokkal, hogy a borravaló neve oroszul máig ennyi: „teára\".",
+"# A szamovár",
+"A szó azt jelenti: „magától főző\". A gép belsejében cső van, abba parázs kerül, körülötte forr a víz. {Э'то самова'р.} Ezt a mondatot már te is el tudod olvasni. Az első darabok az Urálban készültek, de a hírnevet Tula fegyverkovácsai szerezték: 1778-ban nyílt ott az első szamovárműhely, és száz év múlva már a város jelképe volt.",
+"Miért ilyen fontos? Mert órákon át melegen tartja a vizet. A nagy családnak, a sok vendégnek nem kellett újra tüzet rakni. Közben halkan zümmög, és ez a hang lett az otthon hangja. Orosz írók egész jeleneteket építettek rá.",
+"# Hogyan isszák?",
+"A titok a kettős rendszer. Egy kis kannában nagyon erős teát főznek. Ebből ujjnyit öntenek a csészébe, és forró vízzel hígítják, ki-ki az ízlése szerint. Így egy kanna egész estére elég.",
+"- Citrommal: ezt több országban egyszerűen orosz teának hívják.",
+"- Lekvárral: nem keverik bele, hanem kiskanállal eszik mellé.",
+"- Kockacukorral: a régiek a foguk közé vették, és azon át szürcsölték a teát, hogy spóroljanak.",
+"- Csészealjból: a kereskedőfeleségek képein így isszák, hogy hamarabb hűljön.",
+"# A pohár a vonaton",
+"Van még egy tárgy, amelybe az oroszok fele szerelmes: a díszes fém pohártartó. Az üvegpoharat védi, a kezedet meg a forróságtól óvja. A távolsági vonatokon ma is ebben hozza a kalauz a teát. Csörög benne a kanál, az ablakban nyírfák, és még tizennégy óra van hátra.",
+"! Ha vendégségben teát kínálnak, az nem a búcsú jele, hanem gyakran a kezdeté. És üres kézzel ne menj: egy doboz keksz vagy egy torta illik „a teához\"."
+],
+"y": [
+"Szamovár begyújtása",
+"как топить самовар на дровах"
+]
+},
+{
+"id": "kemence",
+"w": 5,
+"p": "f",
+"k": "Népszokás",
+"t": "A kemence, amelyben lakni is lehetett",
+"l": "Fűtött, főzött, gyógyított, sőt fürödtek benne. És beszélt is, legalábbis a mesében.",
+"b": [
+"Az orosz {печь} nem kályha a sarokban. Egy hagyományos faházban a szoba negyedét is elfoglalhatta: több tonna tégla és agyag, akkora, hogy tetején két-három ember elfért fekve. Az egész otthon köréje rendeződött.",
+"# Egy tűz, egész nap",
+"Hajnalban befűtötték. Pár óra alatt a vastag falak magukba szívták a hőt, aztán a tűz leégett, a parazsat kikotorták, és a kemence egész nap lassan adta vissza a meleget. Ez az orosz konyha titka is. Nem sütöttek, nem kevergettek, hanem betolták az edényt, és hagyták.",
+"Ezért van a régi ételek között annyi, ami órákig puhul: káposztaleves, kása, egyben sült répa, barnára pirult, karamellízű tej. A kenyér volt a legfontosabb. Amíg bent sült, nem volt szabad kiabálni vagy ajtót csapkodni, mert összeesik.",
+"# A legjobb hely a házban",
+"A kemence tetején volt a fekhely. Kint mínusz harminc, ott fent meleg, sötét, gabonaillat. Az öregeké volt, mert fájtak a csontjaik, és a kisgyerekeké, akik fentről hallgatták a nagymama meséit. Nem csoda, hogy annyi mesében kerül elő: ott mesélték őket.",
+"# Fürdő a tűztérben",
+"Ez hihetetlenül hangzik, de sok vidéken, ahol nem volt külön fürdőház, magában a kemencében mosakodtak. Amikor már csak langyosan izzott, kisöpörték, szalmát tettek az aljára, és bemásztak egy dézsa vízzel. Kormosan be, tisztán ki, ha ügyes voltál. Ha nem, kezdhetted elölről.",
+"# A gyerek, akit újrasütöttek",
+"A gyenge, beteg újszülöttel különös szertartást végeztek. Rozstésztába burkolták, csak az arca maradt szabadon, sütőlapátra tették, és háromszor egy pillanatra betolták a már kihűlt, langyos kemencébe. A gondolat: a kisbaba „nem sült meg eléggé\" az anyjában, ezért befejezik a munkát.",
+"Sokan ebből magyarázzák azt a mesejelenetet, amelyben Baba Jaga lapáttal akarja betolni a gyereket a kemencébe. Lehet, hogy eredetileg nem megenni akarta, hanem gyógyítani vagy próbára tenni.",
+"# Füst és rang",
+"A régi házakban sokáig nem volt kémény. A füst a szobában gomolygott, és az ajtón meg egy kis nyíláson ment ki. Reggelente a család a padlóhoz közel guggolva várta, hogy tisztuljon a levegő. Aki kéményt építtetett, az mutatta, hogy megteheti. Az ilyen házat „fehérnek\" hívták, a régit „feketének\".",
+"# Ami a nyelvben maradt",
+"Oroszul „a kemencétől táncol\" az, aki mindig az elejéről kezdi. A mesebeli Jemelja pedig a kemencéjéről le sem száll, hanem azzal utazik a cárhoz, mert egy csuka teljesíti minden kívánságát. Lustának mondják, de gondolj bele: ő az egyetlen parasztfiú, aki magával viszi az otthona melegét.",
+"! A 20. században jött a gázcső és a távfűtés, a kemencék nagy részét lebontották. Ma nyaralókba építtetnek újat, nem kevés pénzért. A meleg emléke erősebb volt a kényelemnél."
+],
+"y": [
+"Főzés orosz kemencében",
+"готовим в русской печи деревня"
+]
+},
+{
+"id": "jakutszk",
+"w": 5,
+"k": "Mindennapok",
+"t": "Élet mínusz ötven fokban",
+"l": "Jakutszkban a halat állva árulják, a házak lábakon állnak, és az iskolások a hőmérőt lesik.",
+"b": [
+"Az oroszlecke egyik első mondata: {Сего'дня ми'нус пять гра'дусов.} Ma mínusz öt fok van. Jakutszkban erre valaki azt kérdezné: tavasz van? Ez a világ egyik leghidegebb nagyvárosa, több mint háromszázezer lakossal, ahol januárban a mínusz negyven megszokott, és mínusz ötven sem ritka.",
+"# Mi történik ilyen hidegben?",
+"A levegő megtelik apró jégkristályokkal, sűrű köd ül a városra. Nem tiszta pára: a kipufogógáz és a kémények füstje is benne ragad, mert nincs szél, ami elvigye. Néhány tíz méterre látsz csak. A lehelet hallhatóan zizeg, ahogy megfagy. A szempillára dér ül, a fémkeretes szemüveg pedig odatapad az arcodhoz, ezért télen kerülik.",
+"Mégsem áll meg az élet. A buszok járnak, a hivatalok nyitva vannak. A séta nem úgy zajlik, hogy elmész valahová, hanem boltról boltra haladsz, és közben felmelegszel.",
+"# Autó, amelyet nem állítanak le",
+"Ha órákra kikapcsolod a motort, reggelig nem indul el. Ezért sokan járatva hagyják, amíg dolguk van, vagy fűtött garázst bérelnek. Az autóra vastag, takaróhoz hasonló huzatot varrnak, és dupla ablaküveget tesznek rá, hogy ne jegesedjen be.",
+"# Ház, amely lábakon áll",
+"A város örökké fagyott talajra épült. Ha egy fűtött ház közvetlenül a földön állna, felolvasztaná maga alatt, és megsüllyedne. Ezért mélyre vert cölöpökre emelik, és alatta kifúj a szél. A csövek sem a föld alatt futnak, hanem szigetelve, a levegőben, az utak fölött kapuívet formálva.",
+"# A piac hűtő nélkül",
+"A híres halpiacon a halak úgy állnak a ládákban, mint a bagettek egy pékségben: függőlegesen, csonttá fagyva. A tejet régen kilóra, korongban adták. A helyiek kedvence a sztroganyina: nyers fagyott hal, amelyet hajszálvékony forgácsokra gyalulnak, és sóval, borssal esznek, mielőtt kiolvadna.",
+"# Mikor nem kell iskolába menni?",
+"Ez minden jakut gyerek legfontosabb kérdése reggelente. A kisebbeknek hamarabb marad el a tanítás, a nagyobbaknak nagyjából mínusz ötven fok táján. Ilyenkor ma már sokszor otthonról, képernyőn tanulnak. A gyerekek egy része persze a váratlan szünetben azonnal kimegy játszani.",
+"# Kik élnek itt?",
+"Nemcsak oroszok. A szahák, más néven jakutok török nyelvet beszélnek, lovat és szarvasmarhát tartanak a sarkkör közelében, és saját eposzuk van. Az utóbbi években a jakut filmek is hírnevet szereztek: kis pénzből, helyi színészekkel, saját nyelven készülnek.",
+"! A legfurcsább a nyár. Júliusban ugyanitt plusz harminc fok is lehet, éjjel is világos van, és szúnyogfelhők szállnak. A leghidegebb és a legmelegebb nap között közel száz fok különbség van.",
+"A helyiek nem hősködnek. Ha kérdezed, azt felelik: nincs szél, ezért nem is olyan rossz. Csak öltözz fel rendesen."
+],
+"y": [
+"Egy nap Jakutszkban",
+"Якутск зима -50 один день из жизни"
+]
+},
+{
+"id": "virag",
+"w": 6,
+"p": "c",
+"k": "Mindennapok",
+"t": "Virágot, de számold meg!",
+"l": "Miért számít, hogy hat vagy hét szál, és mit üzen a szegfű?",
+"b": [
+"Nálunk is páratlan szálat illik adni, de ha a virágos véletlenül hatot köt össze, legfeljebb vállat vonunk. Egy orosz vendégségben ezzel megfagyaszthatod a levegőt. A páros szám ott egyetlen helyre való: a temetőbe.",
+"# A szabály",
+"Élőnek egy, három, öt, hét, kilenc szál. Halottnak kettő, négy, hat. Temetésen gyakran két szál virágot látsz mindenki kezében. Ha a csokorból egy szál letörik, van, aki a párját is kiveszi, hogy a szám rendben legyen.",
+"Tucat fölött enyhül a szigor, mert egy nagy csokrot senki nem számol végig. Azért a {ро'за} rajongói huszonöt vagy százegy szálat vesznek, a biztonság kedvéért.",
+"# Miért épp a páros?",
+"Biztosat senki nem tud, de van néhány elképzelés. Az egyik szerint a páros szám lezárt: minden megtalálta a párját, nincs hová tovább. A páratlanban van egy fölösleges, nyitott tag, tehát mozgás és élet. Mások arra mutatnak rá, hogy egyes vidékeken a halotti szokásokban minden párosával szerepelt.",
+"Az egyház babonának tartja az egészet, és ezt időnként el is mondja. Hatástalanul. Érdekes, hogy a szabály nem is általános: több országban, például Amerikában a tucat rózsa a szerelmes ajándék, Grúziában pedig kifejezetten a párossal örvendeztetik meg az élőket.",
+"# A virágnyelv többi része",
+"- Vörös szegfű: a háborús emlékművek és a veteránok virága. Randevúra ne ezt vidd.",
+"- Sárga virág: sokaknak a szakítás vagy a hűtlenség jele. Egy régi sláger is erősítette ezt.",
+"- Liliom, krizantém: itt nincs olyan erős temetői hangulata, mint nálunk a krizantémnak. Őszi csokorban szívesen látják.",
+"- Mimóza: a tavasz első jele, március 8. illata.",
+"# Ki kap virágot?",
+"Sokkal többen, mint nálunk. A nők nemcsak ünnepen, hanem randevún, vendégségben is. A tanító néni szeptember 1-jén annyit, hogy ki sem látszik mögüle. A színésznek a nézők közvetlenül a kezébe adják a tapsnál. Az éjjel-nappal nyitva tartó virágüzlet a nagyvárosokban természetes. Este tizenegykor is ott áll valaki, aki épp ki akar békülni.",
+"Aki virágot visz, papírban ne adja át, legalábbis a régi illem szerint kibontva illik. A celofán újabb divat, azt rajta szokták hagyni.",
+"! Mentőötlet, ha elszámoltad: vegyél ki egy szálat, és add oda a háziak kislányának vagy a nagymamának. Kettős siker.",
+"# Használd a héten",
+"{Каки'е цветы' ты лю'бишь?} Milyen virágokat szeretsz? Ezt a kérdést jól jegyezd meg. Március 8. már nincs messze, és aznap egész Oroszország ezt próbálja kideríteni, többnyire az utolsó pillanatban."
+],
+"y": [
+"Virágillem oroszul",
+"сколько цветов дарить этикет"
+]
+},
+{
+"id": "harom",
+"w": 6,
+"p": "f",
+"k": "Mese és eredet",
+"t": "A hármas szám titka",
+"l": "Három testvér, három próba, három csók, és három idegen egy üveg vodkával.",
+"b": [
+"Nyiss ki bármilyen orosz mesekönyvet. A cárnak {три} fia van. A hős három napig és három éjjel lovagol. A sárkánynak három feje van, vagy hat, vagy tizenkettő, de mindig hárommal osztható. Miért ragaszkodik ennyire a {ска'зка} ehhez a számhoz?",
+"# A mesélő trükkje",
+"A mesét élőszóban adták elő, könyv nélkül, sötétben. A hármas ismétlés a mesélőnek is, a hallgatónak is kapaszkodó. Az első alkalom megmutatja a feladatot, a második megerősíti a mintát, a harmadik megtöri. Kettő kevés a feszültséghez, négy már unalmas.",
+"Figyeld meg, hogyan osztja a szerepeket: a legidősebb okos, a középső se ilyen, se olyan, a legkisebb pedig bolond. A meséből kiderül, hogy az első kettő csak magára gondol. A legkisebb megosztja a kenyerét egy öregemberrel, és ezzel nyer. A hármas szám tehát igazságot is szolgáltat: a sor végén álló kap esélyt.",
+"# A háromszor kilenc ország",
+"A mese messzi tája a {тридевя'тое ца'рство}, a „háromszor kilencedik cárság\". Huszonhét ország választ el tőle, sőt a mesélők hozzáteszik: a harmincadik birodalomban. Ez nem földrajz. Azt jelenti: olyan messze, ahol már más törvények érvényesek. Egyes kutatók szerint eredetileg a holtak világát jelölte, ahonnan csak a hős tér vissza.",
+"Nálunk ugyanezt az Óperenciás-tengeren túl mondják, ahol a kurta farkú malac túr.",
+"# Szentháromság és ősi rend",
+"A kereszténységben a Szentháromság miatt lett szent a hármas. Oroszul a mondás is úgy tartja: Isten szereti a hármat. Ezt akkor mondják, ha valami kétszer nem sikerült, és újra próbálod. De a szám valószínűleg régebbi ennél. Ég, föld, alvilág. Múlt, jelen, jövő. Születés, élet, halál. Az emberi fej szereti hármasával rendezni a világot.",
+"# Hármasok a hétköznapokban",
+"- Húsvétkor hagyományosan háromszor csókolják arcon egymást.",
+"- Baj ellen háromszor köpnek jelképesen a bal válluk fölött, aztán háromszor megkopogtatják a fát. A bal vállon ül ugyanis az ördög.",
+"- A trojka három ló egymás mellett: a középső üget, a két szélső vágtat, kifelé fordított fejjel. Gyors és látványos, Gogol magát Oroszországot hasonlította hozzá.",
+"- A három vitéz, Ilja, Dobrinya és Aljosa együtt áll őrt a híres festményen.",
+"# A szovjet hármas",
+"A hatvanas években a legolcsóbb üveg vodka ára nagyjából három rubel volt. Három férfi, egy-egy rubel: épp kijött. Így született a szokás, hogy a bolt előtt idegenek is összeálltak. Aki két ujját a kabátja gallérjához emelte, az harmadik társat keresett. A „hármasban\" kifejezést ma is értik, akkor is, ha senki nem iszik.",
+"! Figyeld ezután a meséket, amiket nézel: ha valami kétszer nem sikerült, dőlj hátra. A harmadik jön, és az más lesz."
+],
+"y": [
+"Orosz népmese rajzfilmen",
+"русские народные сказки мультфильм Иван царевич"
+]
+},
+{
+"id": "csebureska",
+"w": 6,
+"k": "Film",
+"t": "Csebureska, aki egy narancsosládából esett ki",
+"l": "Senki nem tudja, milyen állat. Épp ezért szereti mindenki.",
+"b": [
+"Barna, bundás, akkora, mint egy kétéves gyerek, és két óriási, kerek füle van. Nem medve, nem majom. Maga sem tudja, kicsoda. Ő Csebureska, a legismertebb orosz mesefigura, akinek képe ott van bögrén, matricán, útlevéltokon, sőt olimpiai egyenruhán.",
+"# A történet",
+"Eduard Uszpenszkij 1966-ban megjelent könyvében a kis lény egy meleg országban bemászik egy ládába, teleeszi magát naranccsal, és elalszik. Egy nagyváros gyümölcsboltjában bontják ki. Leültetik az asztalra, ő eldől. Leültetik a székre, leesik. Az eladó erre nevezi el: a név egy régi, mókás szóból jön, amely nagyjából azt jelenti, hogy „eldől, nagyot puffan\".",
+"Elviszik az állatkertbe, de ott sem kell, mert nem tudják, melyik ketrecbe való. Végül egy telefonfülkében kap otthont.",
+"# A magányos krokodil",
+"A másik főhős Géna, a {крокоди'л}, aki az állatkertben dolgozik, mégpedig krokodilként. Reggel bemegy, este kalapban, pipával hazamegy, és egyedül sakkozik. Egy nap hirdetést ragaszt ki: fiatal krokodil barátokat keres. Géna ötvenéves.",
+"Így találkozik Csebureskával. A történet innentől arról szól, hogy egy városban, ahol mindenki egyedül van, néhányan összefognak, és házat építenek a barátságnak. Ott van még Sapokljak néni is, a kalapos öregasszony, akinek patkány ül a retiküljében, és a rosszaságot tartja a siker útjának. Sokan őt szeretik a legjobban.",
+"# A bábfilm varázsa",
+"1969-ben Roman Kacsanov rendező bábfilmet készített belőle, a figurát Leonyid Svarcman tervezte. Ő adta neki a hatalmas füleket és a gyerekszemet. A filmben kevés a beszéd és sok a csend, a tempó lassú, a szürke várost eső mossa. Az egész egyszerre vicces és szomorú, mint oly sok minden, amit az oroszok szeretnek.",
+"A krokodil harmonikás dala a születésnapról és a kék vagonról szóló másik dal mindenkinek a fejében van. Születésnapon ma is ezt énekelik, ahogy nálunk a Boldog szülinapot.",
+"# Miért szólt ez a felnőttekhez?",
+"A szovjet kultúra a közösséget ünnepelte, a tömeget, a lelkesedést. Ez a film viszont arról beszélt, hogy lehetsz magányos egy lakótelepen is, és az sem baj, ha nem tudod, hová tartozol. Barát kell hozzá, {друг}, nem besorolás.",
+"# Japántól a mozirekordig",
+"Japánban annyira megszerették, hogy új bábfilmek készültek vele. Az orosz olimpiai csapat több olimpián is kabalának választotta, mindig más színű bundával.",
+"2023 elején pedig új, élőszereplős film jött ki róla, és minden addigi orosz film bevételét megelőzte. A kritikusok vitatkoztak rajta, a családok viszont tömegesen vitték a gyerekeiket, és közben a saját gyerekkorukat is visszakapták két órára.",
+"! Kezdőknek kiváló: a régi részek körülbelül húszpercesek, lassan és tisztán beszélnek bennük. Nézd meg előbb hang nélkül, majd hanggal, és vadászd a már ismert szavaidat."
+],
+"y": [
+"Az első bábfilm: Géna, a krokodil",
+"Крокодил Гена мультфильм 1969"
+]
+}
 ]
