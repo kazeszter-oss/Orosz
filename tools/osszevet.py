@@ -6,7 +6,7 @@ from faster_whisper import WhisperModel
 sys.path.insert(0, 'tools')
 from szoveg import silero, szovegek
 os.makedirs('ki', exist_ok=True); torch.set_num_threads(4)
-m, *_ = torch.hub.load('snakers4/silero-models', 'silero_tts', language='ru', speaker='v5_cis_base', trust_repo=True)
+m, *_ = torch.hub.load('snakers4/silero-models:master', 'silero_tts', language='ru', speaker='v5_cis_base', trust_repo=True, skip_validation=True)
 wh = WhisperModel('small', device='cpu', compute_type='int8')
 norm = lambda x: re.sub('[^а-я ]', '', x.lower().replace('ё', 'е')).strip()
 def form(x):

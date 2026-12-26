@@ -9,7 +9,7 @@ P = ["приве'т", "спаси'бо", "Меня' зову'т А'нна. Я о
 napl = {'szoveg': [silero(p) for p in P]}
 for mid in ('v5_cis_base', 'v5_ru'):
     try:
-        m, *_ = torch.hub.load('snakers4/silero-models', 'silero_tts', language='ru', speaker=mid, trust_repo=True)
+        m, *_ = torch.hub.load('snakers4/silero-models:master', 'silero_tts', language='ru', speaker=mid, trust_repo=True, skip_validation=True)
         hangok = [s for s in m.speakers if s != 'random' and (mid == 'v5_ru' or s.startswith('ru_'))]
         napl[mid] = {'mind': list(m.speakers), 'hossz': {}}
         for h in hangok:

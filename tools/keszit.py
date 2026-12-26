@@ -7,7 +7,7 @@ sys.path.insert(0, 'tools')
 from szoveg import silero, szovegek
 MODELL, HANG, SR = 'v5_cis_base', 'ru_oksana', 48000
 torch.set_num_threads(4); os.makedirs('ki', exist_ok=True); os.makedirs('t', exist_ok=True)
-m, *_ = torch.hub.load('snakers4/silero-models', 'silero_tts', language='ru', speaker=MODELL, trust_repo=True)
+m, *_ = torch.hub.load('snakers4/silero-models:master', 'silero_tts', language='ru', speaker=MODELL, trust_repo=True, skip_validation=True)
 S = szovegek(); hibak, hossz, idx, adat, hely = {}, {}, {}, [], 0
 def mp3(n):
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f't/{n}.wav', '-ac', '1', '-ar', '24000', '-b:a', '48k', '-map_metadata', '-1', f't/{n}.mp3'], check=True)

@@ -46,10 +46,10 @@ def szovegek(mappa='.'):
         i = next(iter(j)).index("'"); return w[:i] + "'" + w[i:]
     out, kimarad = {}, []
     for s in [*ki, *(x for x in extra if x not in ki)]:
-        t = re.sub(r'\.\.\.', '', re.sub(SZO, potol, s)).strip(' ,')
+        t = re.sub(r' */ *', ', ', re.sub(r'\.\.\.', '', re.sub(SZO, potol, s))).strip(' ,')
         rossz = re.search('[A-Za-zÀ-ÿőűŐŰ0-9_\\[\\]|+=/<>*]', t) or not re.search(f'[{V}]', t) or \
             any(not any(c in V for c in w) and w.lower() not in ('в', 'к', 'с', 'ж', 'б') for w in re.findall(SZO, t)) or \
-            re.search(r"(^|[ ,])[а-яё]([ ,]|$)", t) and re.fullmatch(r"([а-яё]{1,2}[ ,–-]*)+", t)
+            re.fullmatch(r"[а-яё]([ ,–-]+[а-яё])+", t)
         if rossz and s not in ki: kimarad.append(s)
         else: out[s] = t
     return out, kimarad
