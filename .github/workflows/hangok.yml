@@ -16,8 +16,15 @@ jobs:
       - run: |
           sudo apt-get update -q && sudo apt-get install -yq ffmpeg
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -q omegaconf scipy numpy faster-whisper
-      - run: python tools/keszit.py
+          pip install -q omegaconf scipy numpy faster-whisper 'av<15'
+      # „[ellenőrzés]" a feltöltés üzenetében: nem készít újat, csak a kész csomagot hallgatja vissza.
+      - if: ${{ !contains(github.event.head_commit.message, '[ellenőrzés]') }}
+        run: python tools/keszit.py
+      - if: ${{ contains(github.event.head_commit.message, '[ellenőrzés]') }}
+        run: |
+          mkdir -p ki
+          for f in hangok.ohp hangok.json naplo.json; do curl -fsSL -o ki/$f https://raw.githubusercontent.com/${{ github.repository }}/hangok-kesz/ki/$f; done
+      - run: python tools/ellenor.py
       - uses: actions/upload-artifact@v4
         with: {name: ki, path: ki}
   ment:

@@ -1,5 +1,5 @@
 """A teljes hangcsomag: hangok.ohp + hangok.json (változat, méret)."""
-import hashlib, json, os, random, re, struct, subprocess, sys
+import hashlib, json, os, re, struct, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np, torch
 from scipy.io import wavfile
@@ -29,19 +29,8 @@ fej = json.dumps(idx, ensure_ascii=False, separators=(',', ':')).encode()
 cs = b'OHP1' + struct.pack('<I', len(fej)) + fej + b''.join(adat)
 open('ki/hangok.ohp', 'wb').write(cs)
 json.dump({'v': hashlib.sha256(cs).hexdigest()[:10], 'n': len(idx), 'm': len(cs)}, open('ki/hangok.json', 'w'))
-# Ellenőrzés: gyanús tempó, és mintán visszahallgatás beszédfelismerővel.
+# Ellenőrzés: gyanús tempó. A visszahallgatást az ellenor.py végzi.
 betu = lambda k: max(1, len(re.findall('[А-Яа-яЁё]', k)))
 t = sorted((round(h / betu(k), 3), k) for k, h in hossz.items() if betu(k) > 4)
 napl = {'db': len(idx), 'hibak': hibak, 'gyors': t[:12], 'lassu': t[-12:], 'masodperc': round(sum(hossz.values()))}
-try:
-    from faster_whisper import WhisperModel
-    import difflib
-    w = WhisperModel('small', device='cpu', compute_type='int8')
-    norm = lambda x: re.sub('[^а-я ]', '', x.lower().replace('ё', 'е')).strip()
-    random.seed(1); minta = random.sample([x for x in kesz if len(x[1].split()) >= 3], 200); r = []
-    for n, k in minta:
-        h = ''.join(x.text for x in w.transcribe(f't/{n}.mp3', language='ru', beam_size=1)[0])
-        r.append((round(difflib.SequenceMatcher(None, norm(k), norm(h)).ratio(), 2), k, h.strip()))
-    r.sort(); napl['felismeres'] = {'atlag': round(sum(x[0] for x in r) / len(r), 3), 'pontos': sum(x[0] == 1 for x in r), 'minta': len(r), 'legrosszabb': r[:20]}
-except Exception as e: napl['felismeres'] = repr(e)[:400]
 json.dump(napl, open('ki/naplo.json', 'w'), ensure_ascii=False, indent=1)
