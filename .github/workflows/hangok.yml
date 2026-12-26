@@ -16,7 +16,7 @@ jobs:
       - run: |
           sudo apt-get update -q && sudo apt-get install -yq ffmpeg
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -q omegaconf scipy numpy faster-whisper 'av<15'
+          pip install -q omegaconf scipy numpy faster-whisper
       # „[ellenőrzés]" a feltöltés üzenetében: nem készít újat, csak a kész csomagot hallgatja vissza.
       - if: ${{ !contains(github.event.head_commit.message, '[ellenőrzés]') }}
         run: python tools/keszit.py
