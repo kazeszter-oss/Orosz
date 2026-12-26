@@ -397,7 +397,7 @@ hetem=w=>{const N=[0,1,2,3,4,5,6].map(i=>w*7+i),kesz=N.filter(isD),sz=Array.from
 let TP=null;
 /* Két pipálható, nem kötelező pont: S.k 'h:nap:f' (füzet) és 'h:nap:s' (szöveghallgatás), a bemelegítésben a nap b0–b4. A haladásba nem számít. */
 const khK=(d,x)=>(S.k[`h:${d}:${x}`]||0)>0,khSor=(d,x,c,t)=>`<div class="kr"><input type="checkbox" id="kh${x}" data-kh="${d}:${x}"${khK(d,x)?' checked':''}><div><label for="kh${x}"><b>${c}</b></label><p>${t}</p></div></div>`,
-khSz='Hallgass ma valamit oroszul, amihez kedved van, például YouTube-on vagy Spotifyon.',
+khSz='Hallgass valamit oroszul.',
 kihiv=(t,d)=>`<section class="c kh"><p style="margin:0 0 8px"><span class="kind">Nem kötelező</span></p><h2>Ка́тя mai kihívása</h2>${t?khSor(d,'f','Füzetbe',fmt(t)):''}${khSor(d,'s','Szöveghallgatás',khSz)}</section>`,
 tipp=d=>{if(!TP)return '';if(d===364)return TP.veg;const w=d/7|0,L=TP.n[d%7];return L[w%L.length].replace('{SZO}',`{${W[d*5+w%5][0]}}`).replace('{KIF}',`{${K[w].n?.[0]||''}}`)};
 /* Bemelegítés: öt gyakorlónap december 27–31. között (now() < 0). Szavai nincsenek a words.json-ban, a haladás az S.k-ban: 'b:nap' kész, 'b:nap:rész' > 0 megvan. A terv szavait és az ismétlést nem érinti. A hangjuk: proba.json. */
@@ -787,7 +787,7 @@ const futas=k=>{if(fut||allatja()==='soha'||matchMedia('(prefers-reduced-motion:
 let var_=0,kov=0;const kovAllat=e=>{var_=0;kov=allatja()==='gyak'?(e?30:90+Math.random()*60):(e?60:240+Math.random()*120)};kovAllat(1);
 setInterval(()=>{if(document.hidden||allatja()==='soha')return;var_++;if(var_>=kov&&!foglalt()&&!fut){futas();kovAllat()}},1000);
 /* Frissítésgomb: MINDEN feltöltésnél új VER kell (a leckék vagy szavak változásakor is). Indításkor és visszaváltáskor nézi meg, van-e újabb. */
-const VER='2026-12-26.44';let uj=0;
+const VER='2026-12-26.45';let uj=0;
 const ujabb=async()=>{if(Date.now()-uj<6e4||!navigator.onLine)return;uj=Date.now();if(!$('#hp'))getPk();
  try{const q=await fetch('index.html',{cache:'no-store'});if(!q.ok)return;const v=(await q.text()).match(/const VER='([^']+)'/)?.[1];if(!v||v===VER||$('#fr'))return;
   $('#up').innerHTML='<span>Új változat érhető el.</span><button class="b" id="fr">Frissítés</button>';$('#fr').onclick=()=>{$('#fr').disabled=true;save();location.reload()}}catch{}};
