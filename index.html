@@ -204,7 +204,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
 Promise.all([...['words.json','lessons.json','basics.json'].map(f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()})),fetch('olvas.json').then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([w,k,x,o])=>{W=w;OL=o;K=k;BA=x.b;RE=x.r;day=clamp(now(),0,364);const p=new URLSearchParams(location.search);if(p.has('szoveg')||p.has('cim')){pre=(p.get('szoveg')||p.get('cim')||'').replace(/https?:\/\/\S+/g,'').trim().slice(0,120);history.replaceState(null,'',location.pathname+'#szotar')}route()}).catch(()=>{M.innerHTML='<section class="c"><h2>Nem töltődtek be a leckék</h2><p>Ellenőrizd a kapcsolatot, és nyisd meg újra az oldalt.</p></section>'});
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 /* Frissítésgomb: MINDEN feltöltésnél új VER kell (a leckék vagy szavak változásakor is). Indításkor és visszaváltáskor nézi meg, van-e újabb. */
-const VER='2026-12-26.7';let uj=0;
+const VER='2026-12-26.8';let uj=0;
 const ujabb=async()=>{if(Date.now()-uj<6e4||!navigator.onLine)return;uj=Date.now();if(!$('#hp'))getPk();
  try{const q=await fetch('index.html',{cache:'no-store'});if(!q.ok)return;const v=(await q.text()).match(/const VER='([^']+)'/)?.[1];if(!v||v===VER||$('#fr'))return;
   $('#up').innerHTML='<span>Új változat érhető el.</span><button class="b" id="fr">Frissítés</button>';$('#fr').onclick=()=>{$('#fr').disabled=true;save();location.reload()}}catch{}};
