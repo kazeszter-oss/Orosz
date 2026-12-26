@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     strategy:
-      matrix: {r: [0, 1, 2, 3, 4, 5]}
+      matrix: {r: [0]}
     steps:
       - uses: actions/checkout@v4
         with: {persist-credentials: false}
@@ -18,7 +18,7 @@ jobs:
       - run: |
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q omegaconf scipy numpy transformers
-      - run: python tools/gyengul.py ${{ matrix.r }} 6
+      - run: python tools/gyengul.py ${{ matrix.r }} 1
       - uses: actions/upload-artifact@v4
         with: {name: 'ki${{ matrix.r }}', path: ki}
   ment:
