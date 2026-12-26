@@ -7,7 +7,7 @@ permissions:
 jobs:
   keszit:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -17,6 +17,7 @@ jobs:
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q omegaconf scipy numpy faster-whisper
       - run: python tools/katya.py
+      - run: python tools/heti.py
       - run: |
           git config user.name hangkeszito
           git config user.email actions@users.noreply.github.com
