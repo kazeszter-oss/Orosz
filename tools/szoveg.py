@@ -1,6 +1,6 @@
 """A tananyag minden meghallgatható szövege, és átalakításuk a Silero jelölésére.
 Kulcs: a szöveg pontosan úgy, ahogy az app kéri, hangsúlyjellel (до'ма ≠ дома')."""
-import json, re
+import json, os, re
 V = 'аеёиоуыэюяАЕЁИОУЫЭЮЯ'
 # Egy szótagú, a beszédben hangsúlytalan szavak: ezekre nem teszünk jelet.
 GYENGE = set('и а но да не ни на по за до из от од об во со ко под над при про для без же бы ли то'.split())
@@ -60,6 +60,12 @@ def szovegek(mappa='.'):
 # Kiejtés szerinti átírás ott, ahol a modell mérve nem hasonítja a hangokat (vokszál helyett vogzál).
 KIEJT = [('экза', 'эгза'), ('вокза', 'вогза'), ('рюкза', 'рюгза'), ('футбо', 'фудбо'), ('баскетбо', 'баскедбо'), ('спортза', 'спордза'),
          ('анекдо', 'анегдо'), ("та'кже", "та'гже"), ("про'сьб", "про'зьб"), ("сде'л", "зде'л"), ("ску'чно", "ску'шно"), ("лёгк", "лёхк"), ("легко'", "лехко'")]
+# Szavanként mért javítások: ahol a modell nem gyengítette a hangsúlytalan о/е/я hangot (вода' → вада', язы'к → езы'к).
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'kiejtes.json'), encoding='utf-8') as f: GYENGUL = json.load(f)
+def gyengit(m):
+    w = m.group(0); b = GYENGUL.get(w.lower())
+    return w if not b else b if w[0].islower() else b[0].upper() + b[1:]
+
 def kiejtes(s):
     for a, b in KIEJT:
         s = re.sub(r"(?<![а-яёА-ЯЁ'])" + a, lambda m: b if m.group(0)[0].islower() else b[0].upper() + b[1:], s, flags=re.I)
@@ -69,7 +75,7 @@ def kiejtes(s):
     return s
 
 def silero(s):
-    s = kiejtes(s)
+    s = re.sub(SZO, gyengit, kiejtes(s))
     egyedul = len(re.findall(r'[А-Яа-яЁё]+', s.replace("'", ''))) == 1
     def szo(m):
         w = m.group(0)
