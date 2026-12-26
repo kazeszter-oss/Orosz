@@ -1,0 +1,680 @@
+[
+{
+"d": 1,
+"r": "вот",
+"h": "íme, itt van",
+"t": "vot",
+"m": "Ezt mondod, amikor megmutatsz vagy átadsz valamit. Olyan, mint a „tessék, itt van”.",
+"p": [
+"Вот мой дом.",
+"Ez itt az én házam.",
+"vot moj dom."
+]
+},
+{
+"d": 4,
+"r": "а",
+"h": "és, pedig",
+"t": "á",
+"m": "Nem egyszerű „és”: szembeállít két dolgot. Kérdést is jól visszadobsz vele.",
+"p": [
+"А ты?",
+"És te?",
+"á tî?"
+]
+},
+{
+"d": 8,
+"r": "ну",
+"h": "nos, na",
+"t": "nu",
+"m": "Időt nyersz vele, vagy lezársz valamit, mint a magyar „na”. Beszédben állandóan hallani.",
+"p": [
+"Ну, пока'!",
+"Na, szia!",
+"nu, pak<b>á</b>!"
+]
+},
+{
+"d": 11,
+"r": "тут",
+"h": "itt",
+"t": "tut",
+"m": "Ugyanaz, mint a {здесь}, csak hétköznapibb.",
+"p": [
+"Я тут.",
+"Itt vagyok.",
+"já tut."
+]
+},
+{
+"d": 15,
+"r": "ла'дно",
+"h": "rendben, jól van",
+"t": "l<b>á</b>dna",
+"m": "Laza beleegyezés vagy lezárás. Barátok közt mindig jó, hivatalos helyen inkább {хорошо'}.",
+"p": [
+"Ла'дно, пока'!",
+"Jól van, szia!",
+"l<b>á</b>dna, pak<b>á</b>!"
+]
+},
+{
+"d": 18,
+"r": "так",
+"h": "így, úgy; szóval",
+"t": "ták",
+"m": "Egyedül is megáll: „így”, „úgy”, vagy mondat elején „szóval”.",
+"p": [
+"Как так?",
+"Hogyhogy?",
+"kák ták?"
+]
+},
+{
+"d": 22,
+"r": "ведь",
+"h": "hiszen",
+"t": "vegy'",
+"m": "Olyasmire emlékeztetsz vele, amit a másik is tudhat. Hangsúlytalanul, gyorsan mondják.",
+"p": [
+"Ведь э'то мой брат!",
+"Hiszen ez a testvérem!",
+"vegy <b>e</b>ta moj brát!"
+]
+},
+{
+"d": 25,
+"r": "на'до",
+"h": "kell",
+"t": "n<b>á</b>da",
+"m": "Mindig ugyanez az alakja. Az mond vele valamit, akinek kell: {мне} = nekem.",
+"p": [
+"Мне на'до спать.",
+"Aludnom kell.",
+"mnye n<b>á</b>da szpáty."
+]
+},
+{
+"d": 29,
+"r": "тепе'рь",
+"h": "most már",
+"t": "tyip<b>e</b>r'",
+"m": "A {сейча'с} azt jelenti, hogy ebben a percben. A {тепе'рь} azt, hogy most már másképp van, mint eddig.",
+"p": [
+"Тепе'рь я понима'ю.",
+"Most már értem.",
+"tyip<b>e</b>r já panyim<b>á</b>ju."
+]
+},
+{
+"d": 32,
+"r": "про'сто",
+"h": "csak, egyszerűen",
+"t": "pr<b>o</b>szta",
+"m": "Kisebbíti, amit mondasz: semmi különös, csak ennyi.",
+"p": [
+"Я про'сто смотрю'.",
+"Csak nézelődöm.",
+"já pr<b>o</b>szta szmatr'<b>u</b>."
+]
+},
+{
+"d": 36,
+"r": "пора'",
+"h": "ideje, itt az ideje",
+"t": "par<b>á</b>",
+"m": "Egyetlen szóval jelzed, hogy menni vagy kezdeni kell.",
+"p": [
+"Мне пора'.",
+"Ideje mennem.",
+"mnye par<b>á</b>."
+]
+},
+{
+"d": 39,
+"r": "наприме'р",
+"h": "például",
+"t": "naprim<b>e</b>r",
+"m": "Pontosan úgy használod, mint magyarul.",
+"p": [
+"Наприме'р, чай и'ли ко'фе.",
+"Például tea vagy kávé.",
+"naprim<b>e</b>r, csáj <b>i</b>li k<b>o</b>fe."
+]
+},
+{
+"d": 43,
+"r": "де'ло",
+"h": "ügy, dolog",
+"t": "gy<b>e</b>la",
+"m": "Innen jön a {Как дела'?} is, szó szerint: hogy vannak a dolgaid?",
+"p": [
+"Э'то моё де'ло.",
+"Ez az én dolgom.",
+"<b>e</b>ta maj<b>o</b> gy<b>e</b>la."
+]
+},
+{
+"d": 46,
+"r": "тогда'",
+"h": "akkor",
+"t": "tagd<b>á</b>",
+"m": "Kétféle „akkor”: abban az időben, és „ha így van, akkor…”.",
+"p": [
+"Тогда' чай, пожа'луйста.",
+"Akkor teát kérek.",
+"tagd<b>á</b> csáj, pazs<b>á</b>luszta."
+]
+},
+{
+"d": 50,
+"r": "ме'сто",
+"h": "hely",
+"t": "m<b>e</b>szta",
+"m": "Ülőhely és bármilyen más hely is lehet.",
+"p": [
+"Э'то моё ме'сто.",
+"Ez az én helyem.",
+"<b>e</b>ta maj<b>o</b> m<b>e</b>szta."
+]
+},
+{
+"d": 53,
+"r": "домо'й",
+"h": "haza",
+"t": "dam<b>o</b>j",
+"m": "A {до'ма} azt jelenti, hogy otthon, a {домо'й} azt, hogy hazafelé.",
+"p": [
+"Я иду' домо'й.",
+"Hazamegyek.",
+"já id<b>u</b> dam<b>o</b>j."
+]
+},
+{
+"d": 57,
+"r": "кста'ти",
+"h": "apropó, erről jut eszembe",
+"t": "kszt<b>á</b>tyi",
+"m": "Ezzel vezetsz be egy hirtelen eszedbe jutó gondolatot.",
+"p": [
+"Кста'ти, где счёт?",
+"Apropó, hol a számla?",
+"kszt<b>á</b>tyi, gye ss'ot?"
+]
+},
+{
+"d": 60,
+"r": "же",
+"h": "hát, vajon (nyomatékosít)",
+"t": "zse",
+"m": "Önmagában nincs jelentése: az előtte álló szót erősíti meg, mint a magyar „hát”.",
+"p": [
+"Где же меню'?",
+"Hát hol van az étlap?",
+"gye zsî miny<b>u</b>?"
+]
+},
+{
+"d": 64,
+"r": "и'менно",
+"h": "éppen, pont",
+"t": "<b>i</b>mjinna",
+"m": "Rámutat, hogy pont az, és nem más. Egyedül is jó válasz: „pontosan!”.",
+"p": [
+"И'менно он.",
+"Pont ő."
+]
+},
+{
+"d": 67,
+"r": "вообще'",
+"h": "egyáltalán; általában",
+"t": "vaps'<b>e</b>",
+"m": "Tagadással „egyáltalán”, tagadás nélkül „általában véve”. Beszédben sokszor csak „vaps'e” marad belőle.",
+"p": [
+"Я вообще' не зна'ю.",
+"Egyáltalán nem tudom."
+]
+},
+{
+"d": 71,
+"r": "после'дний",
+"h": "utolsó, legutóbbi",
+"t": "paszl<b>e</b>dnyij",
+"m": "Jelző, a főnév neméhez igazodik: {после'дняя}, {после'днее}.",
+"p": [
+"Э'то после'дний стул.",
+"Ez az utolsó szék."
+]
+},
+{
+"d": 74,
+"r": "настоя'щий",
+"h": "igazi, valódi",
+"t": "nasztaj<b>á</b>ss'ij",
+"m": "Azt is jelentheti, hogy jelenlegi, de beszédben többnyire „igazi”.",
+"p": [
+"Он настоя'щий друг.",
+"Ő igazi barát."
+]
+},
+{
+"d": 78,
+"r": "са'мый",
+"h": "a leg…",
+"t": "sz<b>á</b>mîj",
+"m": "Jelző elé téve ez a „leg-”. A nemhez és a számhoz ez is igazodik.",
+"p": [
+"Са'мый лу'чший день!",
+"A legeslegjobb nap!"
+]
+},
+{
+"d": 81,
+"r": "э'тот",
+"h": "ez a, ez az",
+"t": "<b>e</b>tat",
+"m": "Főnév előtt áll, és igazodik hozzá: {э'тот}, {э'та}, {э'то}, {э'ти}.",
+"p": [
+"Э'тот костю'м но'вый.",
+"Ez az öltöny új."
+]
+},
+{
+"d": 85,
+"r": "себя'",
+"h": "magamat, magadat, magát",
+"t": "szib'<b>á</b>",
+"m": "Minden személyre ugyanez az egy szó. Alanyesete nincs is.",
+"p": [
+"Я зна'ю себя'.",
+"Ismerem magam."
+]
+},
+{
+"d": 88,
+"r": "до'лго",
+"h": "sokáig",
+"t": "d<b>o</b>lga",
+"m": "Időtartam. A {давно'} azt mondja, hogy régen, a {до'лго} azt, hogy hosszú ideig.",
+"p": [
+"Я до'лго чита'ю.",
+"Sokáig olvasok."
+]
+},
+{
+"d": 92,
+"r": "любо'й",
+"h": "bármelyik, akármilyen",
+"t": "l'ub<b>o</b>j",
+"m": "Ha mindegy, melyik. Ez is jelző, ragozódik.",
+"p": [
+"Любо'й фильм.",
+"Bármelyik film jó."
+]
+},
+{
+"d": 95,
+"r": "тру'дно",
+"h": "nehéz, nehezen",
+"t": "tr<b>u</b>dna",
+"m": "Nem súlyra mondják, hanem arra, amit nehéz megcsinálni.",
+"p": [
+"Тру'дно, но интере'сно.",
+"Nehéz, de érdekes."
+]
+},
+{
+"d": 99,
+"r": "легко'",
+"h": "könnyű, könnyen",
+"t": "l'ihk<b>o</b>",
+"m": "A {г} itt h-nak hangzik. A {тру'дно} párja.",
+"p": [
+"Э'то легко'!",
+"Ez könnyű!"
+]
+},
+{
+"d": 102,
+"r": "до'лжен",
+"h": "kell neki, köteles",
+"t": "d<b>o</b>lzsîn",
+"m": "Erősebb a {на'до} szónál: kötelesség. Férfi {до'лжен}, nő {должна'}, többen {должны'}.",
+"p": [
+"Он до'лжен учи'ться.",
+"Tanulnia kell."
+]
+},
+{
+"d": 106,
+"r": "сто'лько",
+"h": "ennyi, annyi",
+"t": "szt<b>o</b>l'ka",
+"m": "A {ско'лько} (mennyi) párja. Utána birtokos eset jön.",
+"p": [
+"Сто'лько книг!",
+"Ennyi könyv!"
+]
+},
+{
+"d": 109,
+"r": "сторона'",
+"h": "oldal, irány",
+"t": "sztaran<b>á</b>",
+"m": "Az utca oldala, az irány és a dolgok oldala is ez.",
+"p": [
+"Апте'ка на друго'й стороне'.",
+"A gyógyszertár a másik oldalon van."
+]
+},
+{
+"d": 113,
+"r": "вниз",
+"h": "le, lefelé",
+"t": "vnyisz",
+"m": "A {внизу'} azt mondja, hol: lent. A {вниз} azt, hová: le.",
+"p": [
+"Иди'те вниз.",
+"Menjen lefelé."
+]
+},
+{
+"d": 116,
+"r": "це'лый",
+"h": "egész",
+"t": "c<b>e</b>lîj",
+"m": "Azt is jelenti, hogy teljes, és azt is, hogy ép.",
+"p": [
+"Я це'лый день до'ма.",
+"Egész nap otthon vagyok."
+]
+},
+{
+"d": 120,
+"r": "быва'ть",
+"h": "előfordulni, lenni szokott",
+"t": "bîv<b>á</b>ty",
+"m": "Olyasmi, ami időnként megtörténik. Vigasztalásnak is jó.",
+"p": [
+"Так быва'ет.",
+"Van ilyen."
+]
+},
+{
+"d": 123,
+"r": "про'шлый",
+"h": "múlt, előző",
+"t": "pr<b>o</b>slîj",
+"m": "A múlt hét, hónap, év kifejezéséhez kell.",
+"p": [
+"На про'шлой неде'ле.",
+"A múlt héten."
+]
+},
+{
+"d": 127,
+"r": "сле'дующий",
+"h": "következő",
+"t": "szl<b>e</b>dujuss'ij",
+"m": "A {про'шлый} ellentéte. A metróban is ezt hallod a következő megállónál.",
+"p": [
+"На сле'дующей неде'ле.",
+"A jövő héten."
+]
+},
+{
+"d": 130,
+"r": "не'сколько",
+"h": "néhány",
+"t": "ny<b>e</b>szkal'ka",
+"m": "Számszerű: pár darab. Utána birtokos többes jön.",
+"p": [
+"Не'сколько мину'т.",
+"Néhány perc."
+]
+},
+{
+"d": 134,
+"r": "огро'мный",
+"h": "hatalmas",
+"t": "agr<b>o</b>mnîj",
+"m": "Erősebb, mint a {большо'й}.",
+"p": [
+"Э'то огро'мный торт!",
+"Ez egy hatalmas torta!"
+]
+},
+{
+"d": 137,
+"r": "показа'ть",
+"h": "megmutatni",
+"t": "pakaz<b>á</b>ty",
+"m": "Egyszeri mutatás. A {пока'зывать} a hosszan tartó vagy ismétlődő párja.",
+"p": [
+"Покажи'те, пожа'луйста.",
+"Mutassa meg, kérem."
+]
+},
+{
+"d": 141,
+"r": "спроси'ть",
+"h": "megkérdezni",
+"t": "szprasz<b>i</b>ty",
+"m": "Egy kérdés, egyszer. A {спра'шивать} a folyamatos párja.",
+"p": [
+"Мо'жно спроси'ть?",
+"Kérdezhetek valamit?"
+]
+},
+{
+"d": 144,
+"r": "одна'жды",
+"h": "egyszer, egy nap",
+"t": "adn<b>á</b>zsdî",
+"m": "Így kezdődnek a történetek, mint nálunk az „egyszer volt”.",
+"p": [
+"Одна'жды ве'чером он пришёл домо'й.",
+"Egy este hazajött."
+]
+},
+{
+"d": 148,
+"r": "поня'ть",
+"h": "megérteni",
+"t": "pany<b>á</b>ty",
+"m": "Amikor leesik. A {понима'ть} az állapot (értem), a {поня'ть} a pillanat (megértettem).",
+"p": [
+"Я хочу' поня'ть.",
+"Meg akarom érteni."
+]
+},
+{
+"d": 151,
+"r": "сде'лать",
+"h": "megcsinálni",
+"t": "zgy<b>e</b>laty",
+"m": "A {де'лать} befejezett párja: kész lesz, eredménye van. Az első {с} z-nek hangzik.",
+"p": [
+"Я хочу' э'то сде'лать.",
+"Meg akarom csinálni."
+]
+},
+{
+"d": 155,
+"r": "отве'тить",
+"h": "válaszolni (egyszer)",
+"t": "atv<b>e</b>tyity",
+"m": "Egyetlen válasz. A folyamatos párja a {отвеча'ть}.",
+"p": [
+"Я не могу' отве'тить.",
+"Nem tudok válaszolni."
+]
+},
+{
+"d": 158,
+"r": "станови'ться",
+"h": "válni valamivé, egyre … lesz",
+"t": "sztanav<b>i</b>cca",
+"m": "Lassú változás, időjárásról is mondják.",
+"p": [
+"Стано'вится хо'лодно.",
+"Kezd hideg lenni."
+]
+},
+{
+"d": 162,
+"r": "вро'де",
+"h": "mintha, úgy tűnik",
+"t": "vr<b>o</b>gye",
+"m": "Akkor mondod, ha nem vagy benne biztos.",
+"p": [
+"Вро'де идёт дождь.",
+"Mintha esne az eső."
+]
+},
+{
+"d": 165,
+"r": "пойти'",
+"h": "elindulni, elmenni (gyalog)",
+"t": "pajty<b>i</b>",
+"m": "Az {идти'} befejezett párja: a mozgás kezdete.",
+"p": [
+"Пойдём домо'й!",
+"Menjünk haza!"
+]
+},
+{
+"d": 169,
+"r": "пое'хать",
+"h": "elindulni (járművel)",
+"t": "paj<b>e</b>haty",
+"m": "Ugyanez járművel. Gagarin is ezzel a szóval indult el az űrbe.",
+"p": [
+"Пое'хали!",
+"Indulás!"
+]
+},
+{
+"d": 172,
+"r": "прие'хать",
+"h": "megérkezni (járművel)",
+"t": "prij<b>e</b>haty",
+"m": "A {при-} előtag azt jelzi, hogy valaki ideér.",
+"p": [
+"Он уже' прие'хал.",
+"Már megérkezett."
+]
+},
+{
+"d": 176,
+"r": "выходи'ть",
+"h": "kimenni, leszállni",
+"t": "vîhagy<b>i</b>ty",
+"m": "Járműről leszállni is ez. A tömött metróban ezzel kérdezik meg, hogy leszállsz-e.",
+"p": [
+"Вы сейча'с выхо'дите?",
+"Most száll le?"
+]
+},
+{
+"d": 179,
+"r": "хва'тит",
+"h": "elég, elég lesz",
+"t": "hv<b>á</b>tyit",
+"m": "Egyetlen szóval leállítasz valamit. Barátságosan is mondható, de lehet szigorú.",
+"p": [
+"Хва'тит!",
+"Elég!"
+]
+},
+{
+"d": 183,
+"r": "дать",
+"h": "adni (egyszer)",
+"t": "dáty",
+"m": "A {дава'ть} befejezett párja. Kérésnél ezt használod.",
+"p": [
+"Да'йте чек, пожа'луйста.",
+"Adjon blokkot, kérem."
+]
+},
+{
+"d": 186,
+"r": "о'ба",
+"h": "mindkettő",
+"t": "<b>o</b>ba",
+"m": "Hímnemű és semleges szavakhoz {о'ба}, nőneműekhez {о'бе}.",
+"p": [
+"О'ба помидо'ра кра'сные.",
+"Mindkét paradicsom piros."
+]
+},
+{
+"d": 190,
+"r": "не'которые",
+"h": "néhány, egyes",
+"t": "ny<b>e</b>katarîje",
+"m": "Nem a darabszám a fontos, hanem hogy nem mindegyik.",
+"p": [
+"Не'которые я'годы ки'слые.",
+"Némelyik bogyó savanyú."
+]
+},
+{
+"d": 193,
+"r": "чужо'й",
+"h": "másé, idegen",
+"t": "csuzs<b>o</b>j",
+"m": "A {свой} (saját) ellentéte.",
+"p": [
+"Э'то чужо'й зонт.",
+"Ez valaki másnak az esernyője."
+]
+},
+{
+"d": 197,
+"r": "родно'й",
+"h": "saját, szülő-, közeli",
+"t": "radn<b>o</b>j",
+"m": "A {род} (nemzetség) szóból jön: ami születésedtől a tiéd.",
+"p": [
+"Мой родно'й язы'к – венге'рский.",
+"Az anyanyelvem a magyar."
+]
+},
+{
+"d": 200,
+"r": "зна'чить",
+"h": "jelenteni",
+"t": "zn<b>á</b>csity",
+"m": "Ha nem értesz egy szót, ezzel kérdezel rá.",
+"p": [
+"Что э'то зна'чит?",
+"Mit jelent ez?"
+]
+},
+{
+"d": 204,
+"r": "соверше'нно",
+"h": "teljesen, tökéletesen",
+"t": "szavirs<b>e</b>nna",
+"m": "Hangsúlyos, kicsit választékos „teljesen”.",
+"p": [
+"Соверше'нно ве'рно!",
+"Teljesen igaz!"
+]
+},
+{
+"d": 207,
+"r": "кро'ме того'",
+"h": "ezenkívül, ráadásul",
+"t": "kr<b>o</b>me tav<b>o</b>",
+"m": "Új érvet fűzöl vele a mondanivalódhoz. A {того'} szóban a {г} v-nek hangzik.",
+"p": [
+"Кро'ме того', э'то вку'сно.",
+"Ráadásul finom is."
+]
+}
+]
