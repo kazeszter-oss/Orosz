@@ -1,5 +1,5 @@
 // Előbb a hálózat, hogy a frissítés azonnal megjöjjön; net nélkül a mentett példány.
-const C='orosz-3',F=['./','index.html','words.json','lessons.json','basics.json','manifest.webmanifest','icon-192.png','icon-512.png'];
+const C='orosz-4',F=['./','index.html','words.json','lessons.json','basics.json','olvas.json','manifest.webmanifest','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||/hangok\.(ohp|json)$/.test(u.pathname))return;
