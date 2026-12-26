@@ -4,16 +4,16 @@ import numpy as np
 sys.path.insert(0, 'tools')
 from szoveg import SZO, V, silero, szovegek
 ZP = dict(zip('пткс', 'бдгз'))
-KEZI = {"ску'чно": "ску'шно", "лёгкий": "лёхкий", "мя'гкий": "мя'хкий", "легко'": "лехко'", "мя'гко": "мя'хко"}
-def atir(w):
-    if w.lower() in KEZI: return KEZI[w.lower()]
-    return re.sub(r"([пткс])(?=ь?[бдгзж])", lambda m: ZP[m.group(1)], w)
 def lista():
-    T, _ = szovegek(); r = {}
+    """Elöljárók a következő szó első hangja előtt."""
+    T, _ = szovegek(); r, db = {}, {}
     for s in T.values():
-        for w in re.findall(SZO, s):
-            w = w.lower()
-            if atir(w) != w: r[w] = atir(w)
+        for e, w in re.findall(r"(?<![а-яё'])([сквСКВ]|[оО]т|[иИ]з|[бБ]ез|[пП]од|[нН]ад) ([а-яёА-ЯЁ']+)", s):
+            e, w = e.lower(), w.lower(); u, k = e[-1], w[0]
+            if u in 'скт' and k in 'бдгзж': c = {'с': 'з', 'к': 'г', 'т': 'д'}[u]
+            elif u in 'вздб' and k in 'пткфсшчцщх': c = {'в': 'ф', 'з': 'с', 'д': 'т'}.get(u, u)
+            else: continue
+            if db.get(e, 0) < 7 and f'{e} {w}' not in r: r[f'{e} {w}'] = f'{e[:-1]}{c} {w}'; db[e] = db.get(e, 0) + 1
     return r
 if __name__ == '__main__':
     L = lista()
