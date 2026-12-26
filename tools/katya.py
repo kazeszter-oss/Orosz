@@ -1,11 +1,11 @@
-# Néhány külön felvétel készítése: a SZ lista szövegeiből ki/proba.json lesz ({szöveg: base64 mp3}), a ki/proba.txt pedig a beszédfelismerős ellenőrzés.
+# Néhány külön felvétel készítése: a tools/lista.json szövegeiből ki/proba.json lesz ({szöveg: base64 mp3}), a ki/proba.txt pedig a beszédfelismerős ellenőrzés.
 import os, subprocess, sys, json, base64
 import numpy as np, torch
 from scipy.io import wavfile
 from scipy.signal import resample_poly
 sys.path.insert(0, 'tools')
 from szoveg import silero
-SZ = "Бог".split()
+SZ = json.load(open('tools/lista.json', encoding='utf-8'))
 SR = 48000; os.makedirs('ki', exist_ok=True)
 m, *_ = torch.hub.load('snakers4/silero-models:master', 'silero_tts', language='ru', speaker='v5_cis_base', trust_repo=True, skip_validation=True)
 from faster_whisper import WhisperModel
