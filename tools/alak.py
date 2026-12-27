@@ -3,9 +3,14 @@ D='/home/claude/dict/';A='/home/claude/app/'
 n=lambda s:s.replace("'",'').lower().replace('ё','е')
 W=json.load(open(A+'words.json'));wi={}
 for w in W: wi.setdefault(n(w[0]),w)
-K={}
-for l in open('/home/claude/s/kieg.txt'):
+K={};FO={};OVR={}
+for l in open('/home/claude/app/tools/kieg.txt'):
     a,b=l.rstrip('\n').split('=',1)
+    if a[0]=='!':
+        a=a[1:]; OVR[n(a)]=(a,b); K.pop(n(a),None)
+        if n(a) not in wi: K[n(a)]=(a,b)
+        continue
+    if '=' in b: b,FO[n(a)]=b.split('=',1)
     if n(a) not in wi: K.setdefault(n(a),(a,b))
 C={}
 for f in('nouns','verbs','adjectives','others'):
@@ -41,9 +46,11 @@ for k,acc,hu in [(k,w[0],0) for k,w in wi.items() if not re.search(r'[ ?!.]',k)]
     if acc is None:
         c=C.get(k)
         a0=K[k][0]
-        if not c and "'" not in a0 and a0 not in('мне','мной','нас','нам','вас','вам','ей','им'): ures.append(k); continue
-        if "'" in a0 or not c: ki.append([a0,hu,'']); continue
+        if k in FO: ki.append([a0,hu,FO[k]]); continue
+        if not c and "'" not in a0 and 'ё' not in a0 and a0 not in('Русь','мне','мной','нас','нам','вас','вам','ей','им'): ures.append(k); continue
+        if not c: ki.append([a0,hu,'']); continue
         c=[z for z in c if z[1]['bare'].lower()==a0.lower()] or c
+        if "'" in a0 and not any(r['accented'].split(',')[0].strip()==a0 for _,r in c): print('hangsúly?',a0,[r['accented'] for _,r in c])
         acc=tisz(c[0][1]['accented'].split(',')[0]) or c[0][1]['bare']
     fo=[x for x in KEZI.get(k,'').split() if x] if k in KEZI else alakok(k,acc)
     if k=='весь': pass
@@ -52,6 +59,7 @@ for k,acc,hu in [(k,w[0],0) for k,w in wi.items() if not re.search(r'[ ?!.]',k)]
         if x.replace("'",'').lower()!=acc.replace("'",'').lower() or x!=acc:
             if n(x)==k and not ("'" in x and x!=acc and "'" in acc): continue
             if x not in s: s.append(x)
+    if k in OVR and hu==0: hu=OVR[k][1]
     if hu==0 and not s: continue
     ki.append([acc,hu,' '.join(s)])
 for k in('его','ее','их'):
@@ -60,6 +68,3 @@ json.dump(ki,open(A+'alak.json','w'),ensure_ascii=False,separators=(',',':'))
 import os,gzip
 print(len(ki),'kieg',sum(1 for x in ki if x[1]),'alak',sum(len(x[2].split()) for x in ki),os.path.getsize(A+'alak.json'),len(gzip.compress(open(A+'alak.json','rb').read())))
 print('nincs a szótárban:',ures)
-print('W szó alak nélkül:',[w for w in wi if w not in {n(x[0]) for x in ki} and ' ' not in w][:150])
-print([x for x in ki if n(x[0]) in('рука','любить','я','весь','мой','сердце','дом','идти','бы','звезда','быть','хороший')])
-print('névmás W-ben:',[k for k in KEZI if k not in wi])
