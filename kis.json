@@ -89,12 +89,12 @@
  {
   "r": "ведь",
   "h": "hiszen",
-  "t": "vegy'",
+  "t": "vety",
   "m": "Olyasmire emlékeztetsz vele, amit a másik is tudhat. Hangsúlytalanul, gyorsan mondják.",
   "p": [
    "Ведь э'то мой брат!",
    "Hiszen ez a testvérem!",
-   "vegy <b>e</b>ta moj brát!"
+   "vety <b>e</b>ta moj brát!"
   ]
  },
  {
@@ -210,7 +210,7 @@
  {
   "r": "и'менно",
   "h": "éppen, pont",
-  "t": "<b>i</b>mjinna",
+  "t": "<b>i</b>minna",
   "m": "Rámutat, hogy pont az, és nem más. Egyedül is jó válasz: „pontosan!”.",
   "p": [
    "И'менно он.",
