@@ -131,6 +131,10 @@ let KH=null;const HH=new Map,HB={};const kulon=async()=>{try{return KH??=Object.
 let PV='',dl='';const loadPk=async()=>{const m=new Map;PV='';for(const p of await idb('readonly',s=>s.getAll())||[]){if(p.v)PV=p.v;for(const k in p.i)m.set(k,[p.b,...p.i[k]])}for(const [k,b] of await kulon())m.set(k,b);for(const [k,b] of HH)m.set(k,b);PK=m};
 /* A heti olvasmányok hangja hetenként külön fájl (heti/10.json…), csak akkor töltődik le, amikor kell; a hangcsomag mellé kerül. */
 const hetiHang=w=>HB[w]??=fetch(`heti/${w}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{for(const k in j){const u=Uint8Array.from(atob(j[k]),c=>c.charCodeAt(0)),v=[new Blob([u]),0,u.length];HH.set(k,v);PK.set(k,v)}return true}).catch(()=>{delete HB[w];return false});
+/* Dalszavak hangja: 2048 kis fájl (dalhang/N.json, szó → base64 ogg), a szó hash-e adja a számát; csak a dalban szereplők töltődnek le. Készíti: tools/dalhang.py a dalhang-keszit ágon. */
+const dhSz=t=>{let h=0;for(const c of norm(t))h=(h*31+c.charCodeAt(0))%1000003;return h%2048},dhF={},
+dalHang=t=>{if([t,pl(t)].some(x=>PK.has(x)))return Promise.resolve();const n=dhSz(t);return dhF[n]??=fetch(`dalhang/${n}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{for(const k in j)if(!PK.has(k)){const u=Uint8Array.from(atob(j[k]),c=>c.charCodeAt(0)),v=[new Blob([u]),0,u.length,'audio/ogg'];HH.set(k,v);PK.set(k,v)}}).catch(()=>{delete dhF[n]})},
+varj=(p,ms)=>Promise.race([p,new Promise(r=>setTimeout(r,ms))]);
 const addPk=async(f,ver)=>{const b=await f.slice(0,8).arrayBuffer();if(new TextDecoder().decode(b.slice(0,4))!=='OHP1')throw new Error('rossz');const n=new DataView(b).getUint32(4,true),i=JSON.parse(await f.slice(8,8+n).text()),d=new Blob([await f.slice(8+n).arrayBuffer()]);await idb('readwrite',s=>{if(ver)s.clear();return s.add({i,b:d,v:ver})});await loadPk();return Object.keys(i).length};
 /* A hangcsomag magától jön le; mobilneten és törlés után csak gombnyomásra. */
 const HK='orosz27-hang',hs=t=>{dl=t;const e=$('#hp');if(e)e.textContent=t};
@@ -141,7 +145,7 @@ async function getPk(kezi){if(dl)return;try{hs('Keresem a hangokat…');const q=
  catch{if(kezi)note('Nem sikerült letölteni a hangokat. Ellenőrizd a kapcsolatot és a szabad helyet, majd próbáld újra.')}finally{hs('');if($('#hp'))draw()}}
 loadPk().catch(()=>{}).then(()=>getPk());
 const hush=()=>{HG.a?.pause();au?.pause();if(auU)URL.revokeObjectURL(auU);au=null;auU=''};
-const pack=(t,r)=>new Promise((ok,no)=>{const [b,o,l]=PK.get(t);hush();auU=URL.createObjectURL(b.slice(o,o+l,'audio/mpeg'));const a=au=new Audio(auU);a.preservesPitch=true;a.playbackRate=r<.8?.72:1;a.onended=ok;a.onpause=ok;a.onerror=no;a.play().catch(no)});
+const pack=(t,r)=>new Promise((ok,no)=>{const [b,o,l,y]=PK.get(t);hush();auU=URL.createObjectURL(b.slice(o,o+l,y||'audio/mpeg'));const a=au=new Audio(auU);a.preservesPitch=true;a.playbackRate=r<.8?.72:1;a.onended=ok;a.onpause=ok;a.onerror=no;a.play().catch(no)});
 const dev=(t,r,h=1)=>new Promise((ok,no)=>{const y=window.speechSynthesis;if(!y)return no();const v=y.getVoices().find(v=>/^ru/i.test(v.lang));const u=new SpeechSynthesisUtterance(t);u.lang='ru-RU';if(v)u.voice=v;u.rate=r;u.pitch=h;u.onend=ok;u.onerror=no;y.cancel();y.speak(u);setTimeout(()=>{if(!y.speaking&&!y.pending)no()},1500)});
 /* A hangsúlyjeles szöveg a kulcs: до'ма (otthon) és дома' (házak) külön felvétel. */
 const speak=async(t,r)=>{const k=[t,pl(t)].find(x=>PK.has(x));if(k)try{return await pack(k,r)}catch{}return dev(pl(t),r)};
@@ -263,13 +267,14 @@ dalSzov=d=>d.sz?`<section class="c"><h3>Dalszöveg</h3><p class="small">Érints 
 :`<section class="c"><h3><label for="dst">Dalszöveg</label></h3><p>Keresd meg a szöveget, másold ki, és illeszd be ide. Utána minden szavát meg tudod érinteni.</p><p><a target="_blank" rel="noopener" href="https://www.google.com/search?q=${encodeURIComponent((d.e+' '+d.c).trim()+' текст песни')}">A szöveg keresése</a></p><textarea id="dst" rows="7" maxlength="15000" lang="ru" autocapitalize="off" spellcheck="false" placeholder="Ide illeszd be…"></textarea><p class="small" style="margin:6px 0 12px">Csak a te telefonodon tárolódik.</p><button class="b" id="dsm">Mentem a szöveget</button></section>`,
 dalSzovW=(id,d)=>{const uj=()=>{const y=scrollY;dalaim();scrollTo(0,y)};
  if(!d.sz){$('#dst').value=d.szr||'';$('#dsm').onclick=()=>{const t=szTiszta($('#dst').value).trim();if(!/[а-яё]/i.test(t)){note('Orosz, cirill betűs szöveget illessz be.');$('#dst').focus();return}dalPut(id,{sz:t,szr:''});uj();note('Elmentettem a szöveget.')};return}
+ alKer().then(async()=>{if(!AL)return;const L=[...new Set((d.sz.match(SZR)||[]).flatMap(w=>{const l=szoTal(w);return l.length?[...szoKi(w,l),l[0][0]]:[]}))];for(let i=0;i<L.length&&tab==='dalaim'&&oid===id;i+=6)await Promise.all(L.slice(i,i+6).map(dalHang))});
  alKer().then(()=>{const D=$('#dsl');if(!AL||!D)return;const ki=D.ontoggle=()=>{if(D.open)D.lastElementChild.innerHTML=dalSzavak(d.sz).map(([w,l])=>{const a=l[0]?l[0][0]:w.toLowerCase();return `<div class="dsk">${play(a)}<span><b class="ru">${st(a)}</b><br>${l[0]?esc(l[0][1]):`<a target="_blank" rel="noopener" href="${szoFord(w)}">Fordítás a neten</a>`}</span></div>`}).join('')};ki()});
  $('#dse').onclick=()=>{dalPut(id,{sz:'',szr:d.sz});uj();$('#dst').focus()};
  const zar=()=>{$('#dsp')?.remove();$$('.dsz .on').forEach(e=>e.classList.remove('on'))};
  $('.dsz').onkeydown=e=>{if(e.key==='Enter')e.target.click()};$('.dsz').onclick=async e=>{const b=e.target.closest('[data-dw]');if(!b)return;const w=b.dataset.dw;await Promise.race([alKer(),new Promise(r=>setTimeout(r,2500))]);if(!b.isConnected)return;zar();$('#msg').textContent='';b.classList.add('on');
   const l=szoTal(w),A=szoKi(w,l),sor=szTiszta(b.closest('p').textContent),a=A[0]||w.toLowerCase();
   M.insertAdjacentHTML('beforeend',`<div id="dsp" role="dialog" aria-label="A szó jelentése"><button class="x" aria-label="Bezárás">×</button><div class="flex">${(A.length?A:[a]).map(x=>`${play(x)}<b class="ru nagy">${st(x)}</b>`).join('')}</div>${A.length>1?'<p class="small">Más hangsúllyal más alak.</p>':''}${l.length?szoJel(l):`<p>${AL?'Ehhez a szóhoz nincs beépített jelentés.':'A jelentések most nem töltődtek be. Próbáld újra internettel.'}</p>`}<p class="flex small"><a target="_blank" rel="noopener" href="${szoFord(w)}">Szó fordítása</a><a target="_blank" rel="noopener" href="${szoFord(sor)}">Az egész sor fordítása</a></p></div>`);
-  $('#dsp .x').onclick=zar;const r=b.getBoundingClientRect(),p=$('#dsp').getBoundingClientRect();if(r.bottom>p.top-12)scrollBy({top:r.bottom-p.top+40,behavior:'smooth'});say(a)}};
+  $('#dsp .x').onclick=zar;const r=b.getBoundingClientRect(),p=$('#dsp').getBoundingClientRect();if(r.bottom>p.top-12)scrollBy({top:r.bottom-p.top+40,behavior:'smooth'});const me=++run;await varj(dalHang(a),3000);if(me===run&&b.isConnected)say(a)}};
 const dalaim=()=>{const L=dalok(),x=L.find(e=>e[0]===oid);
  if(!x){location.replace('#kultura/media');return}
  const [id,d]=x,n=dalSz(d);M.innerHTML=`<p><a href="#kultura/media">Az összes dalom</a></p><section class="c"><h2>${esc(d.c)}</h2>${d.e?`<p class="small">${esc(d.e)}</p>`:''}<p><a target="_blank" rel="noopener" href="${yt((d.e+' '+d.c).trim())}">Keresés a YouTube-on</a></p><h3>Mennyit értek belőle?</h3><div class="opt">${SZ.map((t,i)=>`<button data-dsz="${i}" aria-pressed="${i===n}"${i===n?' class="g"':''}>${t}</button>`).join('')}</div>${d.h.length?`<h3>Így változott</h3><table>${d.h.map(h=>`<tr><td>${new Date(h[0]).toLocaleDateString('hu-HU',{year:'numeric',month:'long',day:'numeric'})}</td><td>${SZ[h[1]]}</td></tr>`).join('')}</table>`:''}</section>
@@ -628,7 +633,7 @@ const route=()=>{if(!K.length)return;hgStop();if(hoM){run++;hush();hoM=0}const [
 addEventListener('hashchange',route);document.addEventListener('change',e=>{const k=e.target.dataset?.kh;if(k){S.k['h:'+k]=e.target.checked?Date.now():-Date.now();save()}});{const N=$('#nv'),ide=e=>{const a=e.target.closest('a');if(a&&a.hash===location.hash){e.preventDefault();route()}};$('#mb').onclick=()=>{menu();N.showModal()};$('#nm').onclick=ide;N.onclick=e=>{if(e.target===N||e.target.closest('a,.x'))N.close();ide(e)}}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if(d.rec!=null)rec(b);else if(d.ft!=null)ftorol(b);else if(d.cmp)cmp(b.closest('.fp'),d.cmp==='2');
- else if(d.say!=null)say(d.say,.9,b.classList.contains('p')?b:null);else if(d.slow!=null)say(d.slow,.7,b.parentNode.querySelector('.p'));
+ else if(d.say!=null)tab==='dalaim'?varj(dalHang(d.say),3000).then(()=>say(d.say,.9,b)):say(d.say,.9,b.classList.contains('p')?b:null);else if(d.slow!=null)say(d.slow,.7,b.parentNode.querySelector('.p'));
  else if(d.pb!=null)prob(d.pb);
  else if(d.day!=null&&K.length){bel=1;day=clamp(+d.day,0,364);quiz=null;rv=null;if(tab!=='ma')location.hash='ma';else{bel=2;draw();scrollTo(0,0)}}
  else if(d.ug)odabb(d.ug);
@@ -854,7 +859,7 @@ const futas=k=>{if(fut||allatja()==='soha'||matchMedia('(prefers-reduced-motion:
 let var_=0,kov=0;const kovAllat=e=>{var_=0;kov=allatja()==='gyak'?(e?30:90+Math.random()*60):(e?60:240+Math.random()*120)};kovAllat(1);
 setInterval(()=>{if(document.hidden||allatja()==='soha')return;var_++;if(var_>=kov&&!foglalt()&&!fut){futas();kovAllat()}},1000);
 /* Frissítésgomb: MINDEN feltöltésnél új VER kell (a leckék vagy szavak változásakor is). Indításkor és visszaváltáskor nézi meg, van-e újabb. */
-const VER='2026-12-27.17';let uj=0;
+const VER='2026-12-27.18';let uj=0;
 const ujabb=async()=>{if(Date.now()-uj<6e4||!navigator.onLine)return;uj=Date.now();if(!$('#hp'))getPk();
  try{const q=await fetch('index.html',{cache:'no-store'});if(!q.ok)return;const v=(await q.text()).match(/const VER='([^']+)'/)?.[1];if(!v||v===VER||$('#fr'))return;
   $('#up').innerHTML='<span>Új változat érhető el.</span><button class="b" id="fr">Frissítés</button>';$('#fr').onclick=()=>{$('#fr').disabled=true;save();location.reload()}}catch{}};
