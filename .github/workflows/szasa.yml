@@ -16,7 +16,14 @@ jobs:
           sudo apt-get update -q && sudo apt-get install -yq ffmpeg
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q omegaconf scipy numpy faster-whisper
-      - run: python tools/katya.py
+      - if: "!contains(github.event.head_commit.message, '[javit]')"
+        run: python tools/katya.py
+      - if: contains(github.event.head_commit.message, '[javit]')
+        run: |
+          pip install -q transformers huggingface_hub
+          git clone -q --depth 1 -b main https://github.com/${{ github.repository }} main
+          python tools/javit.py
+          rm -rf main
       - if: contains(github.event.head_commit.message, '[heti]')
         run: python tools/heti.py
       - run: |
