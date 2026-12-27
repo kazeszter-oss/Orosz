@@ -261,7 +261,7 @@ const folk=k=>`<section class="c cu">${hol('olvas')}<h2>${st(k.f[0])}</h2><p sty
 /* Alapok fejezet elolvasva: S.k 'a:sorszám' (a basics.json sorrendje ne változzon) */
 const alapK=i=>(S.k['a:'+i]||0)>0,alapT=i=>alapK(i)?' · elolvasva':kA(i)?CS:'',alapS=i=>`<span data-as="${i}" class="small" style="color:var(--ok)">${alapT(i)}</span>`;
 const chap=c=>c.b.map(([k,x])=>k==='T'?tab2(x):k==='!'?`<p class="warn">${fmt(x)}</p>`:k==='?'?`<details class="q"><summary>${fmt2(x[0])}</summary><p>${fmt(x[1])}</p></details>`:`<p>${fmt(x)}</p>`).join('')+(i=>`<p style="margin:16px 0"><button class="b q" data-alap="${i}">${alapK(i)?'Elolvasva. Visszavonom':'Elolvastam'}</button></p>`)(BA.indexOf(c));
-const fmt2=t=>esc(t).replace(/\{(.+?)\}/g,(_,a)=>`<span class="ru">${st(a)}</span>`);
+const fmt2=t=>st(t).replace(/\{(.+?)\}/g,(_,a)=>`<span class="ru">${a}</span>`);
 const media=(k,i)=>`<section class="c cu">${hol('kultura/media')}<h2>${st(k.m[1])}</h2><p class="small">A hét ${({dal:'dala',mese:'meséje',film:'filmje',videó:'videója'})[k.m[0]]} · ${esc(k.m[2])}</p><p>${fmt(k.m[4])}</p><div class="flex"><a class="b" target="_blank" rel="noopener" href="${yt(k.m[3])}">Keresés a YouTube-on</a><button class="b q" data-seen="${i}">${seen(i)?'Megvolt. Visszavonom':'Megvolt'}</button></div></section>`;
 let kf='mind';const cult=()=>{if(!van())return lista();const N=K.slice(0,52);M.innerHTML=`<section class="c" data-g="media"><h2>Dalból tanulni</h2><p>1. Hallgasd meg szöveg nélkül, csak élvezd. 2. Nézd meg a szöveget a videó alatt, és keresd meg az ismerős szavakat. 3. Hallgasd újra szöveggel. 4. Énekeld a refrént, akkor is, ha hamis.</p><p style="margin:0" class="small">Egy kísérletben épp magyar kifejezéseket tanultak így felnőttek, akik nem tudtak magyarul: akik énekelve ismételték, jobban teljesítettek, mint akik csak mondták.</p></section>
 <section class="c" data-g="media"><h2>A kedvenceid: orosz vagy ukrán?</h2><p>Az öt dalból egy orosz (<b>Матушка</b>), négy pedig <b>ukrán</b>. A két nyelv közeli rokon, a cirill írás is majdnem ugyanaz, ezért könnyű összekeverni őket. Van egy gyors trükk: ha <span class="ru">і, ї, є</span> vagy <span class="ru">ґ</span> betűt látsz, az nem orosz.</p>
@@ -816,7 +816,7 @@ const futas=k=>{if(fut||allatja()==='soha'||matchMedia('(prefers-reduced-motion:
 let var_=0,kov=0;const kovAllat=e=>{var_=0;kov=allatja()==='gyak'?(e?30:90+Math.random()*60):(e?60:240+Math.random()*120)};kovAllat(1);
 setInterval(()=>{if(document.hidden||allatja()==='soha')return;var_++;if(var_>=kov&&!foglalt()&&!fut){futas();kovAllat()}},1000);
 /* Frissítésgomb: MINDEN feltöltésnél új VER kell (a leckék vagy szavak változásakor is). Indításkor és visszaváltáskor nézi meg, van-e újabb. */
-const VER='2026-12-27.8';let uj=0;
+const VER='2026-12-27.9';let uj=0;
 const ujabb=async()=>{if(Date.now()-uj<6e4||!navigator.onLine)return;uj=Date.now();if(!$('#hp'))getPk();
  try{const q=await fetch('index.html',{cache:'no-store'});if(!q.ok)return;const v=(await q.text()).match(/const VER='([^']+)'/)?.[1];if(!v||v===VER||$('#fr'))return;
   $('#up').innerHTML='<span>Új változat érhető el.</span><button class="b" id="fr">Frissítés</button>';$('#fr').onclick=()=>{$('#fr').disabled=true;save();location.reload()}}catch{}};
