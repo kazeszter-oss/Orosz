@@ -1,0 +1,43 @@
+name: dalhang
+on:
+  push:
+    branches: [dalhang-keszit]
+permissions:
+  contents: write
+jobs:
+  keszit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      matrix: {i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: main, path: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q omegaconf scipy numpy transformers huggingface_hub
+      - run: python tools/dalhang.py keszit ${{ matrix.i }} 16
+      - uses: actions/upload-artifact@v4
+        with: {name: "r${{ matrix.i }}", path: ki/r*.*, retention-days: 3}
+  ossze:
+    needs: keszit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: main, path: main}
+      - uses: actions/download-artifact@v4
+        with: {path: reszek}
+      - run: |
+          python3 tools/dalhang.py ossze
+          mv dalhang main/dalhang && cp dalhang.txt /tmp/
+          cd main
+          git config user.name hangkeszito
+          git config user.email actions@users.noreply.github.com
+          git checkout -b dalhang-kesz && git add dalhang && git commit -qm "Dalszavak hangja" 
+          mkdir -p tools && cp /tmp/dalhang.txt tools/dalhang-meres.txt && git add tools && git commit -qm "Hangmérés"
+          git push -f origin dalhang-kesz
