@@ -492,9 +492,10 @@ const PR=[
  c:['A balalajka felköltözik a színpadra','A balalajka sokáig falusi mulatságok hangszere volt, már a neve is a pengetést és a fecsegést idézi. Az 1880-as években Vaszilij Andrejev mesteremberekkel új, háromszögletű változatot készíttetett belőle. 1888 márciusában nyolctagú együttesével lépett fel Szentpéterváron, és ezzel megszületett az első orosz népi zenekar.'],
  b:['Hat betű, és majdnem kész az ábécé',[['Х х','erős h'],['Й й','j'],['Э э','e'],['Ю ю','ju'],['Я я','ja'],['Ь ь','nincs hangja, az előtte álló betűt lágyítja']],'A {шампу\'нь} végén a {ь} miatt nem n, hanem ny áll. Ezzel 29 betűt láttál a 33-ból. Négy maradt januárra: {ё}, {щ}, {ы} és {ъ}.']}];
 let pn=null,bel=0;const bem=()=>now()<0&&!bel,maP=()=>clamp(now()+5,0,4),pk=x=>(S.k['b:'+x]||0)>0,PRN={ism:'Ismétlés',szo:'Szavak',kul:'Kultúra',bet:'Betűk',fel:'Feladat'},
-prR=()=>[...(pn?['ism']:[]),'szo','kul','bet','fel'],prK=x=>pk(pn)||pk(pn+':'+x),prSzo=PR.flatMap(p=>p.sz),
-prO=w=>shuf([w,...shuf(prSzo.filter(x=>x!==w)).slice(0,3)]).map(x=>[esc(x[1]),x===w]),prA=w=>`${st(w[0])} = ${esc(w[1])}`,
-prQ={olv:w=>({k:'c',h:`<p>Olvasd ki. Mi ez magyarul?</p><div class="big ru">${st(w[0])}</div>`,o:prO(w),a:prA(w),sayAfter:w[0]}),hal:w=>({k:'c',say:w[0],h:`<p>Hallgasd meg, és válaszd ki a jelentését.</p>${play(w[0])}`,o:prO(w),a:prA(w)}),
+prR=()=>[...(pn?['ism']:[]),'szo','kul','bet','fel'],prK=x=>pk(pn)||pk(pn+':'+x),
+/* A rossz válaszok is csak már látott szavak: ismétlésnél (m) az előző napokéi, gyakorlásnál a maiakkal együtt. */
+prO=(w,m)=>shuf([w,...shuf(PR.slice(0,pn+(m?0:1)).flatMap(p=>p.sz).filter(x=>x!==w)).slice(0,3)]).map(x=>[esc(x[1]),x===w]),prA=w=>`${st(w[0])} = ${esc(w[1])}`,
+prQ={olv:(w,m)=>({k:'c',h:`<p>Olvasd ki. Mi ez magyarul?</p><div class="big ru">${st(w[0])}</div>`,o:prO(w,m),a:prA(w),sayAfter:w[0]}),hal:(w,m)=>({k:'c',say:w[0],h:`<p>Hallgasd meg, és válaszd ki a jelentését.</p>${play(w[0])}`,o:prO(w,m),a:prA(w)}),
  ir:w=>({k:'t',t:w[0],h:`<p class="small">Írd le oroszul</p><div class="big">${esc(w[1])}</div>`,a:prA(w)}),dik:w=>({k:'t',t:w[0],say:w[0],h:`<p>Hallgasd meg, és írd le.</p>${play(w[0])}`,a:prA(w)})},
 prTov=x=>pk(pn)?'':`<button class="b q tv${prK(x)?' k':''}" data-pb="r:${x}" aria-pressed="${prK(x)}">${prK(x)?'✓ Megvan':'Megvan, tovább'}</button>`,
 probaLap=()=>{pn??=maP();const P=PR[pn],R=prR(),kv=R.filter(prK).length,m=R.find(x=>!prK(x)),kesz=pk(pn),holnap=now()<-5;
@@ -510,8 +511,8 @@ ${kihiv(TP?.bem[pn],'b'+pn)}
 prob=a=>{const y=scrollY;if(a==='vissza'){bel=0;draw();scrollTo(0,0)}
  else if(a[0]==='n'){pn=+a.slice(1);quiz=null;if(tab!=='ma')location.hash='ma';else{draw();scrollTo(0,0)}}
  else if(a.startsWith('r:')){const x=a.slice(2),on=!prK(x);S.k[`b:${pn}:${x}`]=on?Date.now():-Date.now();save();draw();scrollTo(0,y);if(on)odabb(prR().find(x=>!prK(x)))}
- else if(a==='ism'){start(shuf(PR.slice(0,pn).flatMap(p=>p.sz)).slice(0,8).map((w,i)=>i%2?prQ.hal(w):prQ.olv(w)),'ma');quiz.pr=`b:${pn}:ism`}
- else if(a==='gyak'){const w=PR[pn].sz,i=shuf(w);start([...shuf(w).map(prQ.olv),...shuf(w).map(prQ.hal),prQ.ir(i[0]),prQ.ir(i[1]),prQ.dik(i[2])],'ma');quiz.pr=`b:${pn}:fel`}
+ else if(a==='ism'){start(shuf(PR.slice(0,pn).flatMap(p=>p.sz)).slice(0,8).map((w,i)=>i%2?prQ.hal(w,1):prQ.olv(w,1)),'ma');quiz.pr=`b:${pn}:ism`}
+ else if(a==='gyak'){const w=PR[pn].sz,i=shuf(w);start([...shuf(w).map(x=>prQ.olv(x)),...shuf(w).map(x=>prQ.hal(x)),prQ.ir(i[0]),prQ.ir(i[1]),prQ.dik(i[2])],'ma');quiz.pr=`b:${pn}:fel`}
  else if(a==='kesz'){const on=!pk(pn);S.k['b:'+pn]=on?Date.now():-Date.now();save();draw();if(on){note(pn===4?'Megvan a bemelegítés! Holnap indul az éves terv.':'Szép munka! Holnap ugyanitt folytatjuk.');scrollTo(0,0);nyN=0;nema()?nyBub(NYU.ugy):nyMond(NYU.ugy);futas('trojka')}}};
 const lesson=()=>{if(bem())return probaLap();const k=K[day/7|0],n=day%7,t=now(),D=due(),ws=[0,1,2,3,4].map(i=>day*5+i);let h='',info='';
  if(t<0)info='<p class="small" style="margin:0 0 4px">A terv január 1-jén, pénteken indul. Addig nyugodtan kipróbálhatod az első leckét.</p><button class="b q" data-pb="vissza" style="margin:0 0 8px">Vissza a bemelegítéshez</button>';
@@ -859,7 +860,7 @@ const futas=k=>{if(fut||allatja()==='soha'||matchMedia('(prefers-reduced-motion:
 let var_=0,kov=0;const kovAllat=e=>{var_=0;kov=allatja()==='gyak'?(e?30:90+Math.random()*60):(e?60:240+Math.random()*120)};kovAllat(1);
 setInterval(()=>{if(document.hidden||allatja()==='soha')return;var_++;if(var_>=kov&&!foglalt()&&!fut){futas();kovAllat()}},1000);
 /* Frissítésgomb: MINDEN feltöltésnél új VER kell (a leckék vagy szavak változásakor is). Indításkor és visszaváltáskor nézi meg, van-e újabb. */
-const VER='2026-12-27.18';let uj=0;
+const VER='2026-12-28.1';let uj=0;
 const ujabb=async()=>{if(Date.now()-uj<6e4||!navigator.onLine)return;uj=Date.now();if(!$('#hp'))getPk();
  try{const q=await fetch('index.html',{cache:'no-store'});if(!q.ok)return;const v=(await q.text()).match(/const VER='([^']+)'/)?.[1];if(!v||v===VER||$('#fr'))return;
   $('#up').innerHTML='<span>Új változat érhető el.</span><button class="b" id="fr">Frissítés</button>';$('#fr').onclick=()=>{$('#fr').disabled=true;save();location.reload()}}catch{}};
